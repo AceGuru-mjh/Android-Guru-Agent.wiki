@@ -6,6 +6,11 @@
 
 <a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=90&section=header&text=Task%20Runtime&fontSize=26&fontAlignY=42" width="100%" alt="Task-Runtime"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3800&pause=700&color=8B5CF6&center=true&vCenter=true&multiline=true&width=620&lines=checkpoints%20at%20boundaries%3Bcrash-safe%20by%20design" alt="typing"/>
+
 </div>
 
 ---
@@ -187,6 +192,12 @@ flowchart TD
 
 - [任务编排器](Task-Orchestrator)（运行时层状态机）· [Agent 模式](Agent-Modes)
 - [工具幂等与恢复](Tool-Idempotency-and-Recovery) · [上下文压缩](Context-Compression)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
 
 ---
 

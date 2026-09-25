@@ -6,6 +6,9 @@
 
 <a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ff69b4&height=90&section=header&text=Pipeline%20Output%20UI&fontSize=26&fontAlignY=42" width="100%" alt="Pipeline-Output-UI"/>
+
 </div>
 
 ---
@@ -114,6 +117,12 @@ shell 的彩色转义码曾原样混入输出 —— 现在在**事件入口**�
 
 - [界面导航地图](UI-Guide) · [UI 审计](UI-Audits) · [Liquid Glass](Liquid-Glass)
 - [Agent 引擎](Agent-Engine)（事件来源）· [工具系统](Tool-System)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
 
 ---
 

@@ -6,6 +6,11 @@
 
 <a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2ea44f&height=90&section=header&text=Chaos%20Engineering&fontSize=26&fontAlignY=42" width="100%" alt="Chaos-Engineering"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3800&pause=700&color=2ea44f&center=true&vCenter=true&multiline=true&width=620&lines=24%20fixes%3Bzero%20fake%20PASS" alt="typing"/>
+
 </div>
 
 ---
@@ -145,6 +150,12 @@ adb shell dumpsys package com.apex.agent | grep VIBRATE   # 期望 granted=true
 
 - [质量门禁](Quality-Gates) · [CI 流水线](CI-Pipelines) · [测试体系](Testing)
 - [故障排查](Troubleshooting) · [安全与隐私](Security-and-Privacy)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
 
 ---
 

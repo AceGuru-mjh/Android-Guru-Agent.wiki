@@ -1,9 +1,13 @@
 <a id="wiki-top"></a>
 <div align="center">
 
-<img src="https://github.com/AceGuru-mjh/Android-Guru-Agent/blob/main/docs/assets/banner.svg?raw=1" alt="Android Guru Agent" width="860"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=header&text=Android%20Guru%20Agent%20Wiki&fontSize=36&fontAlignY=45" width="100%" alt="header"/>
+
+<img src="https://github.com/AceGuru-mjh/Android-Guru-Agent/blob/main/docs/assets/banner.svg?raw=1" alt="Android Guru Agent" width="820"/>
 
 # 📖 Android Guru Agent · Wiki
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=4000&pause=900&color=36BCF7&center=true&vCenter=true&multiline=true&width=640&lines=PRoot%20Ubuntu%2024.04%20on%20your%20phone%3BCognitive%20memory%20with%200-token%20replay%3B109%20tools%20%C2%B7%206%20modes%20%C2%B7%20zero%20server" alt="typing"/>
 
 ### 🤖 原生于 Android 的自主智能体 —— 设备上的大脑、终端、与肌肉记忆
 
@@ -22,6 +26,8 @@ PRoot 沙箱化 Ubuntu 24.04 终端 · 仿生认知记忆 cs-mem · 三级权限
 <a href="https://github.com/AceGuru-mjh/Android-Guru-Agent/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?logo=github" alt="PRs"/></a>
 
 **技术栈**
+
+<img src="https://skillicons.dev/icons?i=kotlin,android,gradle,firebase,bash,linux&theme=light" alt="tech stack"/>
 
 <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/>
 <img src="https://img.shields.io/badge/AGP-8.7.3-3DDC84?logo=android&logoColor=white" alt="AGP"/>
@@ -225,6 +231,16 @@ PRoot 沙箱化 Ubuntu 24.04 终端 · 仿生认知记忆 cs-mem · 三级权限
 ④ 记忆：  多做几次 ③，之后说"再打印一次 HELLO"           ← FSM 宏旁路，0 token 秒回
 ```
 
+## 🎞️ 动效预览
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/AceGuru-mjh/Android-Guru-Agent/main/docs/assets/viro-pet-preview.gif" width="520" alt="动效预览"/>
+
+<sub>仓库内置动效资源（GIF）· 更多 UI 细节见 [Liquid Glass](Liquid-Glass) 与 [流水线输出 UI](Pipeline-Output-UI)</sub>
+
+</div>
+
 ## 📄 文档约定
 
 - Wiki 讲 **"怎么用、怎么改、为什么这样设计"**；仓库 `docs/` 存 **原始设计稿与交付报告**，索引见 [深度文档索引](Docs-Index)。
@@ -234,6 +250,8 @@ PRoot 沙箱化 Ubuntu 24.04 终端 · 仿生认知记忆 cs-mem · 三级权限
 ---
 
 <div align="center">
+
+<img src="https://streak-stats.demolab.com?user=AceGuru-mjh&theme=dark&hide_border=true" alt="commit streak"/>
 
 <a href="https://star-history.com/#AceGuru-mjh/Android-Guru-Agent&Date">
   <picture>
@@ -247,5 +265,7 @@ PRoot 沙箱化 Ubuntu 24.04 终端 · 仿生认知记忆 cs-mem · 三级权限
 Made with ❤️ and a lot of ☕ · Kotlin · Compose · PRoot · Room
 
 **Android Guru Agent** · [仓库](https://github.com/AceGuru-mjh/Android-Guru-Agent) · [报告问题](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues) · [发起 PR](https://github.com/AceGuru-mjh/Android-Guru-Agent/pulls) · [回到顶部](#wiki-top)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%" alt="footer"/>
 
 </div>

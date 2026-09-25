@@ -6,6 +6,11 @@
 
 <a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6E7681&height=90&section=header&text=Contributing&fontSize=26&fontAlignY=42" width="100%" alt="Contributing"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3800&pause=700&color=6E7681&center=true&vCenter=true&multiline=true&width=620&lines=CI%20must%20be%20green%3Bregression%20test%20required" alt="typing"/>
+
 </div>
 
 ---
@@ -112,6 +117,12 @@ Windows 请用 Git Bash / WSL 跑 `.sh`，并保持 LF 换行。详见 [质量�
 ## 8. 相关页面
 
 - [Home](Home) · [Docs-Index](Docs-Index) · [CI-Pipelines](CI-Pipelines) · [Testing](Testing)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
 
 ---
 

@@ -6,6 +6,11 @@
 
 <a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0077B5&height=90&section=header&text=Architecture&fontSize=26&fontAlignY=42" width="100%" alt="Architecture"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3800&pause=700&color=0077B5&center=true&vCenter=true&multiline=true&width=620&lines=core%20is%20pure%20JVM%3Bplatform%20is%20Android%3Bapp%20is%20Compose" alt="typing"/>
+
 </div>
 
 ---
@@ -166,6 +171,12 @@ sequenceDiagram
 | 加一屏 UI | `app/.../ui/screen/<name>/` + 在 `ApexRoot.kt` 抽屉目的地注册 —— 见 [界面导航地图](UI-Guide) |
 | 加一块记忆 | `platform/cs-mem` 的 entity + DAO + 写入 actor —— 见 [cs-mem 认知记忆](cs-mem) |
 | 加一条 CI 门禁 | `.github/workflows/quality-gate.yml` 或 `scripts/` —— 见 [质量门禁](Quality-Gates) |
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
 
 ---
 

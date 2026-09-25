@@ -6,6 +6,9 @@
 
 <a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1F6FEB&height=90&section=header&text=Tool%20Catalog&fontSize=26&fontAlignY=42" width="100%" alt="Tool-Catalog"/>
+
 </div>
 
 ---
@@ -99,6 +102,12 @@
 
 - [工具系统](Tool-System)（契约与执行硬化）· [工具幂等与恢复](Tool-Idempotency-and-Recovery)
 - [终端 API 契约](Terminal-API-Reference) · [浏览器智能体](Browser-Agent) · [插件 SDK](Plugin-SDK)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
 
 ---
 

@@ -6,6 +6,9 @@
 
 <a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2ea44f&height=90&section=header&text=Observability&fontSize=26&fontAlignY=42" width="100%" alt="Observability"/>
+
 </div>
 
 ---
@@ -96,6 +99,12 @@ ToolTraceSpan(callId, toolId, durationMs, outcome, attempt, argsDigest, errorSlu
 
 - [工具系统](Tool-System)（追踪与熔断）· [任务运行时](Task-Runtime)
 - [终端性能](Terminal-Performance) · [混沌工程](Chaos-Engineering) · [故障排查](Troubleshooting)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
 
 ---
 

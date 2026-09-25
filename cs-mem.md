@@ -6,6 +6,11 @@
 
 <a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=00C2D1&height=90&section=header&text=cs%20mem&fontSize=26&fontAlignY=42" width="100%" alt="cs-mem"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3800&pause=700&color=00C2D1&center=true&vCenter=true&multiline=true&width=620&lines=from%20pixels%3Bto%200-token%20muscle%20memory" alt="typing"/>
+
 </div>
 
 ---
@@ -156,6 +161,12 @@ sequenceDiagram
 - [工具系统](Tool-System) —— 3 个记忆召回工具的注册位置
 - [Agent 引擎](Agent-Engine) —— 谁把轨迹交给 `TraceDistiller`
 - [测试体系](Testing) —— cs-mem 的 3 类测试锁定了哪些行为
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
 
 ---
 

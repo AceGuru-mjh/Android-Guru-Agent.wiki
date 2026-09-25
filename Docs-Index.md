@@ -6,6 +6,9 @@
 
 <a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2ea44f&height=90&section=header&text=Docs%20Index&fontSize=26&fontAlignY=42" width="100%" alt="Docs-Index"/>
+
 </div>
 
 ---
@@ -115,6 +118,31 @@
 > [!TIP]
 > 想查某个特性"当初为什么这样做"，先看这里的 ADR / 交付报告；
 > 想知道"现在该怎么写"，看 Wiki；两份不一致时以**代码**为准，欢迎提 Issue 修正 Wiki。
+
+---
+
+## 🎨 本 Wiki 用到的开源视觉 / 动画服务
+
+| 效果 | 服务 | 用在哪 |
+|------|------|--------|
+| 波浪动画横幅（页首 / 页脚） | [capsule-render](https://github.com/kyechan99/capsule-render) | 首页 + 全部 56 页的头部与页脚分割线 |
+| 打字机动画文字 | [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg) | 首页 + 17 个重点页的副标题 |
+| 技术栈图标条 | [skillicons](https://github.com/tandpfun/skill-icons) | 首页技术栈区 |
+| 提交连续打卡统计 | [github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats) | 首页底部 |
+| 徽章 | [shields.io](https://shields.io/) | 全站 |
+| 架构 / 时序 / 状态机图 | [Mermaid](https://mermaid.js.org/)（GitHub 原生渲染） | 各页图示 |
+| Star 增长曲线 | [star-history](https://star-history.com/) | 首页底部 |
+| 动效预览 GIF | 仓库内置 `docs/assets/viro-pet-preview.gif` | 首页"动效预览" |
+
+> [!NOTE]
+> 这些服务都是**纯图片渲染**（SVG / GIF），不引入脚本，因此在 GitHub Wiki 的
+> 严格 HTML 清洗下依然能正常显示与动画。
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
 
 ---
 

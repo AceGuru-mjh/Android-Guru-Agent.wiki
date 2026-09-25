@@ -6,6 +6,9 @@
 
 <a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6E7681&height=90&section=header&text=Roadmap&fontSize=26&fontAlignY=42" width="100%" alt="Roadmap"/>
+
 </div>
 
 ---
@@ -56,6 +59,12 @@
 
 有想法请开 [Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues) 并说明场景；
 带 PoC 的 PR 更受欢迎。提交前请读 [贡献指南](Contributing)。
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
 
 ---
 

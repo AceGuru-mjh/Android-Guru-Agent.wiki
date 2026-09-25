@@ -6,6 +6,11 @@
 
 <a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1F6FEB&height=90&section=header&text=Tool%20System&fontSize=26&fontAlignY=42" width="100%" alt="Tool-System"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3800&pause=700&color=1F6FEB&center=true&vCenter=true&multiline=true&width=620&lines=schema%20is%20validation%3Beight%20layers%20of%20hardening" alt="typing"/>
+
 </div>
 
 ---
@@ -266,6 +271,12 @@ flowchart TD
 - [技能与斜杠命令](Skills-and-Slash-Commands) —— 工具的上一层层封装
 - [cs-mem 认知记忆](cs-mem) —— 记忆工具能被 recalled
 - [测试体系](Testing) —— 工具层测试要求
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
 
 ---
 

@@ -6,6 +6,9 @@
 
 <a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=E95420&height=90&section=header&text=FAQ&fontSize=26&fontAlignY=42" width="100%" alt="FAQ"/>
+
 </div>
 
 ---
@@ -115,6 +118,12 @@ Ubuntu rootfs 依赖 execve + ptrace，一旦升级就整个终端链路失效�
 
 Android 的永久后台不可达。项目用前台服务 + WorkManager 看门狗 + 开机广播做**诚实降级**的保活，
 受厂商策略限制。真正需要长时间跑的任务建议保持在终端会话或前台。
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
 
 ---
 

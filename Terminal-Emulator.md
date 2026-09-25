@@ -6,6 +6,9 @@
 
 <a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=90&section=header&text=Terminal%20Emulator&fontSize=26&fontAlignY=42" width="100%" alt="Terminal-Emulator"/>
+
 </div>
 
 ---
@@ -75,6 +78,12 @@ guest 进程 → PTY（C++ forkpty）→ PtyOutputPump（背压）→ terminal-e
 - [终端运行时](Terminal-Runtime) —— 上层：谁在喂字节
 - [界面导航地图](UI-Guide) —— 终端屏在哪里
 - [模块地图](Module-Map#2-依赖方向谁可以依赖谁) —— 依赖方向的硬约束
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
 
 ---
 

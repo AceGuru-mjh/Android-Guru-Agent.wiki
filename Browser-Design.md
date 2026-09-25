@@ -6,6 +6,11 @@
 
 <a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1F6FEB&height=90&section=header&text=Browser%20Design&fontSize=26&fontAlignY=42" width="100%" alt="Browser-Design"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3800&pause=700&color=1F6FEB&center=true&vCenter=true&multiline=true&width=620&lines=semantic%20refs%3Bphysical%20touch%20injection" alt="typing"/>
+
 </div>
 
 ---
@@ -183,6 +188,12 @@ JS 弹窗人机双通道 · 网页权限三档（拒绝 / 仅此一次 / 总是�
 
 - [浏览器智能体](Browser-Agent)（工具视角）· [工具系统](Tool-System)
 - [UI 审计](UI-Audits) · [混沌工程](Chaos-Engineering)（BrowserEngine 线程契约问题）
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
 
 ---
 

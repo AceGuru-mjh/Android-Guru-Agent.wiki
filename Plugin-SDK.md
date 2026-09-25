@@ -6,6 +6,9 @@
 
 <a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ff69b4&height=90&section=header&text=Plugin%20SDK&fontSize=26&fontAlignY=42" width="100%" alt="Plugin-SDK"/>
+
 </div>
 
 ---
@@ -145,6 +148,12 @@ class WorkflowPluginService : Service() {
 - [技能与斜杠命令](Skills-and-Slash-Commands) —— 更轻量的能力包
 - [模块地图](Module-Map) —— `plugin-api` / `plugin-host` 的依赖方向
 - [安全与隐私](Security-and-Privacy)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
 
 ---
 

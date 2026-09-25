@@ -6,6 +6,11 @@
 
 <a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=90&section=header&text=Terminal%20API%20Reference&fontSize=26&fontAlignY=42" width="100%" alt="Terminal-API-Reference"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3800&pause=700&color=gradient&center=true&vCenter=true&multiline=true&width=620&lines=frozen%20API%20v1.0%3Bcursor-based%20observation" alt="typing"/>
+
 </div>
 
 ---
@@ -158,6 +163,12 @@ s.close()          # 幂等
 
 - [终端运行时](Terminal-Runtime) · [SDK 边界](Terminal-Sdk-Boundary) · [Termux 能力矩阵](Termux-Capability-Matrix)
 - [Ubuntu 生命周期](Ubuntu-Lifecycle) · [终端性能](Terminal-Performance)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
 
 ---
 
