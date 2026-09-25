@@ -1,5 +1,27 @@
 # 质量门禁
 
+<div align="center">
+
+**🛠️ 工程化** · [🏠 首页](Home) › Quality-Gates
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 三条核心规则](#1-三条核心规则)
+- [2. CI 中的其他门禁（静态分析 job）](#2-ci-中的其他门禁静态分析-job)
+- [3. 本地执行](#3-本地执行)
+- [4. 触发门禁后的正确做法](#4-触发门禁后的正确做法)
+- [5. 提交 / PR 的附加要求](#5-提交--pr-的附加要求)
+- [6. 相关页面](#6-相关页面)
+
+</details>
+
 > 除了单元测试，仓库还有一组**结构性门禁**：它们不看"结果对不对"，而是看
 > "代码结构会不会腐烂"。全部由 `quality-gate.yml` 在 CI 中执行，也可以本地跑。
 
@@ -62,3 +84,13 @@ scripts/fetch_rootfs.sh --check   # 内置 rootfs 指纹
 ## 6. 相关页面
 
 - [CI 流水线](CI-Pipelines) · [仓库脚本](Scripts) · [测试体系](Testing)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

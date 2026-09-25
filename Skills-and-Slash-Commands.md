@@ -1,5 +1,27 @@
 # 技能与斜杠命令
 
+<div align="center">
+
+**🔧 能力** · [🏠 首页](Home) › Skills-and-Slash-Commands
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. Skill 是什么](#1-skill-是什么)
+- [2. 让智能体自己装技能（自主闭环）](#2-让智能体自己装技能自主闭环)
+- [3. 市场（Market 屏）的五个货架](#3-市场market-屏的五个货架)
+- [4. 斜杠命令](#4-斜杠命令)
+- [5. 写一个自己的 Skill（Composite 示例）](#5-写一个自己的-skillcomposite-示例)
+- [6. 相关页面](#6-相关页面)
+
+</details>
+
 > **Skill** 是可组合的能力包；**斜杠命令**是它的命令行入口。
 > 二者与市场五个货架共同构成"不用改代码就能扩展智能体"的通道。
 
@@ -101,3 +123,13 @@ flowchart LR
 - [插件 SDK](Plugin-SDK) —— 跨进程版本的能力包
 - [界面导航地图](UI-Guide) —— 市场屏在哪
 - [Contributing](Contributing) —— 提交新技能模板的要求
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

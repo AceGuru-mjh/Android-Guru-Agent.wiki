@@ -1,5 +1,30 @@
 # 流水线输出 UI（Agent 主屏渲染管道）
 
+<div align="center">
+
+**🎨 UI & 扩展** · [🏠 首页](Home) › Pipeline-Output-UI
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 卡片矩阵](#1-卡片矩阵)
+- [2. 工具分类（ToolKind）](#2-工具分类toolkind)
+- [3. 交互语义修正](#3-交互语义修正)
+- [4. ANSI 清理](#4-ansi-清理)
+- [5. 四条架构决策](#5-四条架构决策)
+- [6. CI 括号平衡门禁的"绕行写法"](#6-ci-括号平衡门禁的绕行写法)
+- [7. 修复的五项逻辑缺陷](#7-修复的五项逻辑缺陷)
+- [8. UI 打磨细节](#8-ui-打磨细节)
+- [9. 相关页面](#9-相关页面)
+
+</details>
+
 > Agent 执行过程中每一类输出（文字/代码/文件/选择/工具/思考/Skill/连接器/插件/MCP）
 > 都以最适合的形态呈现。来源 `docs/pipeline-output-optimization.md` 与 `docs/agent-ui-audit.md`。
 
@@ -89,3 +114,13 @@ shell 的彩色转义码曾原样混入输出 —— 现在在**事件入口**�
 
 - [界面导航地图](UI-Guide) · [UI 审计](UI-Audits) · [Liquid Glass](Liquid-Glass)
 - [Agent 引擎](Agent-Engine)（事件来源）· [工具系统](Tool-System)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

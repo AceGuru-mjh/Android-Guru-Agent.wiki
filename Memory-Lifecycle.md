@@ -1,5 +1,27 @@
 # 记忆生命周期
 
+<div align="center">
+
+**💡 记忆** · [🏠 首页](Home) › Memory-Lifecycle
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 四个仿生机制一览](#1-四个仿生机制一览)
+- [2. 跨版本记忆保鲜：拓扑同胚迁移](#2-跨版本记忆保鲜拓扑同胚迁移)
+- [3. 免疫（`MemoryImmuneSystem`）](#3-免疫memoryimmunesystem)
+- [4. 存储层面的硬约束](#4-存储层面的硬约束)
+- [5. 出问题怎么查](#5-出问题怎么查)
+- [6. 相关页面](#6-相关页面)
+
+</details>
+
 > cs-mem 不是"只增不减的日志"，它有四个仿生管理机制：**能量熵增 · 晶化 · 梦境渲染 · 免疫**，
 > 以及针对 App 升级的**拓扑同胚迁移**。本文是 [cs-mem](cs-mem) 的续篇。
 
@@ -105,3 +127,13 @@ flowchart TB
 - [Agent 引擎](Agent-Engine) —— 轨迹来源
 - [测试体系](Testing) —— 稳定边 ID / 蒸馏参数提纯 / 迁移回退闭环 / 回放偏离防护
 - [路线图](Roadmap) —— 语义检索、软删除双时间线等规划
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

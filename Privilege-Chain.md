@@ -1,5 +1,29 @@
 # 权限执行链
 
+<div align="center">
+
+**🔧 能力** · [🏠 首页](Home) › Privilege-Chain
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 三级特权模型](#1-三级特权模型)
+- [2. 运行时探测](#2-运行时探测)
+- [3. 统一流式管道](#3-统一流式管道)
+- [4. 无障碍与 UI 自动化](#4-无障碍与-ui-自动化)
+- [5. 权限矩阵（速查）](#5-权限矩阵速查)
+- [6. 给用户的建议顺序](#6-给用户的建议顺序)
+- [7. 安全边界](#7-安全边界)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > 同一个 `shell_execute` 工具，在有 Root / 有 Shizuku / 什么都没有的设备上**都能用**，
 > 只是能做的事不同 —— 这是 `platform:privilege` 存在的全部理由。
 
@@ -94,7 +118,7 @@ stderr ─┘   ([stderr] 前缀，保留顺序)
 - 权限级别只影响**能调用什么**，不影响**是否确认**：破坏性操作仍走 [工具系统](Tool-System) 的风险门
   （HIGH 风险工具会要求人工确认）；
 - UI 自动化与 cs-mem 屏幕感知同属"可被滥用的能力"，因此 cs-mem 带
-  [记忆免疫系统](Memory-Lifecycle#3-免疫-memoryimmunesystem)，防御悬浮窗钓鱼与无障碍劫持。
+  [记忆免疫系统](Memory-Lifecycle#3-免疫memoryimmunesystem)，防御悬浮窗钓鱼与无障碍劫持。
 
 ## 8. 相关页面
 
@@ -102,3 +126,13 @@ stderr ─┘   ([stderr] 前缀，保留顺序)
 - [终端运行时](Terminal-Runtime) —— PRoot 免 Root 的原理与限制
 - [界面导航地图](UI-Guide) —— 权限屏三态卡片
 - [故障排查](Troubleshooting)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

@@ -1,5 +1,31 @@
 # 混沌工程与崩溃审计
 
+<div align="center">
+
+**🛠️ 工程化** · [🏠 首页](Home) › Chaos-Engineering
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 方法与范围](#1-方法与范围)
+- [2. P0：必现崩溃 / 数据损坏](#2-p0必现崩溃--数据损坏)
+- [3. P1：泄漏与 OOM 三连](#3-p1泄漏与-oom-三连)
+- [4. P1 边界值：SQLite 静默丢数据](#4-p1-边界值sqlite-静默丢数据)
+- [5. P2：兼容性与"永远连不上 / 永久明文"](#5-p2兼容性与永远连不上--永久明文)
+- [6. 已排查确认健壮（避免重复审计）](#6-已排查确认健壮避免重复审计)
+- [7. 遗留风险（登记未修）](#7-遗留风险登记未修)
+- [8. 必现崩溃的复现命令（P0-1）](#8-必现崩溃的复现命令p0-1)
+- [9. 诚实声明规范](#9-诚实声明规范)
+- [10. 相关页面](#10-相关页面)
+
+</details>
+
 > 本项目有两次"混沌工程式"全仓审查（2026-02 评审、2026-09 审计），共落地 **24 处修复**。
 > 这些是**最值得读的"为什么这里这么写"清单**。来源：`docs/chaos-engineering-review.md`、
 > `docs/CHAOS_AUDIT_2026-09.md`。
@@ -119,3 +145,13 @@ adb shell dumpsys package com.apex.agent | grep VIBRATE   # 期望 granted=true
 
 - [质量门禁](Quality-Gates) · [CI 流水线](CI-Pipelines) · [测试体系](Testing)
 - [故障排查](Troubleshooting) · [安全与隐私](Security-and-Privacy)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

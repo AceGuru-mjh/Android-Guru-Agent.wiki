@@ -1,5 +1,27 @@
 # 终端 SDK 边界与模块毕业路线
 
+<div align="center">
+
+**🖥️ 终端 & Linux** · [🏠 首页](Home) › Terminal-Sdk-Boundary
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 已达标的证据](#1-已达标的证据)
+- [2. 保留的 Android 构建面（合法且必要）](#2-保留的-android-构建面合法且必要)
+- [3. 包 → 未来模块映射（毕业路线）](#3-包--未来模块映射毕业路线)
+- [4. 四条拆分不变式（任何 PR 必须保持）](#4-四条拆分不变式任何-pr-必须保持)
+- [5. 当前依赖图](#5-当前依赖图)
+- [6. 相关页面](#6-相关页面)
+
+</details>
+
 > `platform/terminal` 已经**源级达到 SDK 质量**，但物理 Gradle 拆分被刻意推迟。
 > 来源：`docs/terminal/TERMINAL_SDK_BOUNDARY.md`。
 
@@ -66,3 +88,13 @@ app 另依赖：core:* / plugin-sdk（与 terminal 无关）
 - [终端 API 契约](Terminal-API-Reference) · [终端运行时](Terminal-Runtime)
 - [VT100/ANSI 模拟器](Terminal-Emulator)（已是独立模块）
 - [PRoot 二进制溯源](PRoot-Binaries)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

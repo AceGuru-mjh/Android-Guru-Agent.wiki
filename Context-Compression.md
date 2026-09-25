@@ -1,5 +1,28 @@
 # 上下文压缩（P7 三级防线）
 
+<div align="center">
+
+**🧠 Agent 内核** · [🏠 首页](Home) › Context-Compression
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 三级流水线](#1-三级流水线)
+- [2. 各层组件](#2-各层组件)
+- [3. 永不压缩的部分](#3-永不压缩的部分)
+- [4. 相关配置（两套口径必须对齐）](#4-相关配置两套口径必须对齐)
+- [5. 事件与持久化](#5-事件与持久化)
+- [6. 排查技巧](#6-排查技巧)
+- [7. 相关页面](#7-相关页面)
+
+</details>
+
 > 长任务的死穴是上下文窗口。两条执行路径（[Agent 引擎](Agent-Engine) · [任务编排器](Task-Orchestrator)）
 > **共享同一套 `HybridCompressor`**，由 `TokenEstimator` 统一估算水位，逐级触发。
 
@@ -69,7 +92,7 @@ AgentEvent.ContextCompressed(before, after, strategy, …)
 | 现象 | 可能原因 | 怎么办 |
 |------|----------|--------|
 | 频繁出现"上下文已压缩"提示 | 单次工具输出过大（如全文文件、完整 HTML） | 让模型用 `json_path` / `regex_extract` 等结构化工具只取所需片段；检查 L1 是否命中正确的形态分支 |
-| 压缩后模型忘记早先约定 | 被折叠的段落含有关键约束 | 提高 `preserveRecentTurns`，或改用 [Custom 模式](Agent-Engine#六种工作模式)把约束放进 system prompt（永不压缩区） |
+| 压缩后模型忘记早先约定 | 被折叠的段落含有关键约束 | 提高 `preserveRecentTurns`，或改用 [Custom 模式](Agent-Engine#2-六种工作模式agentmode)把约束放进 system prompt（永不压缩区） |
 | 长任务越跑越慢 | L3 每次调用 LLM 摘要成本高 | 优先用 Plan/Spec 模式切分任务；把中间结论写入文件而不是留在上下文里 |
 | 疑似 token 估算不准 | `TokenEstimator` 是估算而非精确 tokenizer | 用较小的 `compressionThreshold` 留安全边界 |
 
@@ -78,3 +101,13 @@ AgentEvent.ContextCompressed(before, after, strategy, …)
 - [Agent 引擎](Agent-Engine) · [任务编排器](Task-Orchestrator)
 - [LLM 适配层](LLM-Adapter) —— 决定窗口上限的来源
 - [cs-mem 认知记忆](cs-mem) —— 长期记忆是压缩之外的信息保存手段
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

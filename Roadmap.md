@@ -1,5 +1,25 @@
 # 路线图
 
+<div align="center">
+
+**📚 参考** · [🏠 首页](Home) › Roadmap
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [✅ 已完成](#-已完成)
+- [🚧 规划中](#-规划中)
+- [🔭 可能的下一步（尚未承诺）](#-可能的下一步尚未承诺)
+- [💡 提建议](#-提建议)
+
+</details>
+
 > 已完成 vs 规划中。规划方向受 MemGPT/Letta、Zep/Graphiti、Voyager、Claude Code 等调研影响
 > （调研全文见 `docs/memory-and-workflow-research.md`，见 [深度文档索引](Docs-Index)）。
 
@@ -36,3 +56,13 @@
 
 有想法请开 [Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues) 并说明场景；
 带 PoC 的 PR 更受欢迎。提交前请读 [贡献指南](Contributing)。
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

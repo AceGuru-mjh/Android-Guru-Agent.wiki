@@ -1,5 +1,33 @@
 # 贡献指南
 
+<div align="center">
+
+**📚 参考** · [🏠 首页](Home) › Contributing
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 硬门禁（不通过就别提）](#1-硬门禁不通过就别提)
+- [2. 架构红线（Reviewer 一定会看）](#2-架构红线reviewer-一定会看)
+- [3. 本地自检（提 PR 前跑一遍）](#3-本地自检提-pr-前跑一遍)
+- [4. PR 描述建议](#4-pr-描述建议)
+- [做了什么](#做了什么)
+- [为什么](#为什么)
+- [怎么验证的](#怎么验证的)
+- [风险与回滚](#风险与回滚)
+- [5. 各领域的"从这里开始"](#5-各领域的从这里开始)
+- [6. 行为准则（简版）](#6-行为准则简版)
+- [7. 许可证](#7-许可证)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > 欢迎 Issue / PR！本页是"提 PR 之前必须知道的事"。
 
 ## 1. 硬门禁（不通过就别提）
@@ -19,7 +47,7 @@
 |------|--------|
 | `core:*` **不得**依赖 Android SDK | 纯 JVM 才能在 CI 静态分析里秒级校验、跑 JVM 单测 |
 | `:terminal-emulator` **不得**依赖 `:platform:terminal` | 详见 [VT100 模拟器](Terminal-Emulator#1-边界约束) |
-| 不要动 `targetSdk = 28` | 详见 [终端运行时](Terminal-Runtime#为什么必须-targetsdk-28) |
+| 不要动 `targetSdk = 28` | 详见 [终端运行时](Terminal-Runtime#3-为什么必须-targetsdk--28) |
 | 新玻璃组件不要自己调 Haze | 包 `GlassSurface` 走 [七档材质](Liquid-Glass#3-七档-glassstyle) |
 | 未实现的能力要标注 | 项目拒绝"假装拥有一枚没实现的特性"（如 Refraction 明确 NOT IMPLEMENTED） |
 
@@ -84,3 +112,13 @@ Windows 请用 Git Bash / WSL 跑 `.sh`，并保持 LF 换行。详见 [质量�
 ## 8. 相关页面
 
 - [Home](Home) · [Docs-Index](Docs-Index) · [CI-Pipelines](CI-Pipelines) · [Testing](Testing)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

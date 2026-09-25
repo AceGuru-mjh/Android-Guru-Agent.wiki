@@ -1,5 +1,30 @@
 # 终端迁移报告（原型 → ATR 运行时）
 
+<div align="center">
+
+**🖥️ 终端 & Linux** · [🏠 首页](Home) › Terminal-Migration
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 一句话结论](#1-一句话结论)
+- [2. 规模](#2-规模)
+- [3. "ONE" 四条验证](#3-one-四条验证)
+- [4. 兼容层：id 不变、内部全换](#4-兼容层id-不变内部全换)
+- [5. 待删除文件（Phase 5 集成后）](#5-待删除文件phase-5-集成后)
+- [6. v1 已知限制（7 条）](#6-v1-已知限制7-条)
+- [7. 测试状态](#7-测试状态)
+- [8. 项目理念（可直接引用）](#8-项目理念可直接引用)
+- [9. 相关页面](#9-相关页面)
+
+</details>
+
 > 终端子系统从原型级的"create PTY + execute + read output"迁移为
 > **ATR（Agent-Native Terminal Runtime）**。来源：`docs/MIGRATION_REPORT.md` +
 > `docs/PHASE4_DEPRECATION_AND_VERIFICATION.md`。
@@ -98,3 +123,13 @@ Phase 2 的 `VT100Emulator.kt` **340 LOC**、9 个 Agent 工具。
 
 - [终端运行时](Terminal-Runtime) · [终端 API 契约](Terminal-API-Reference) · [VT100 模拟器](Terminal-Emulator)
 - [Termux 能力矩阵](Termux-Capability-Matrix)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

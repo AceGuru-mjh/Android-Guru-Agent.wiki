@@ -1,5 +1,27 @@
 # VT100/ANSI 终端模拟器
 
+<div align="center">
+
+**🖥️ 终端 & Linux** · [🏠 首页](Home) › Terminal-Emulator
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 边界约束](#1-边界约束)
+- [2. 职责](#2-职责)
+- [3. 数据流位置](#3-数据流位置)
+- [4. 为什么要自研](#4-为什么要自研)
+- [5. 测试](#5-测试)
+- [6. 相关页面](#6-相关页面)
+
+</details>
+
 > `:terminal-emulator` 是项目自研的**终端渲染引擎**（vendored，源自 ATR Phase 2），
 > 把 guest 进程吐出的字节流还原成一块可渲染的字符屏幕模型。
 
@@ -53,3 +75,13 @@ guest 进程 → PTY（C++ forkpty）→ PtyOutputPump（背压）→ terminal-e
 - [终端运行时](Terminal-Runtime) —— 上层：谁在喂字节
 - [界面导航地图](UI-Guide) —— 终端屏在哪里
 - [模块地图](Module-Map#2-依赖方向谁可以依赖谁) —— 依赖方向的硬约束
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

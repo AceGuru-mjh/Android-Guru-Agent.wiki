@@ -1,5 +1,30 @@
 # Termux 能力对照矩阵
 
+<div align="center">
+
+**🖥️ 终端 & Linux** · [🏠 首页](Home) › Termux-Capability-Matrix
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 终端模拟](#1-终端模拟)
+- [2. PTY / 进程 / 信号](#2-pty--进程--信号)
+- [3. 执行环境（PRoot Ubuntu vs Termux native prefix）](#3-执行环境proot-ubuntu-vs-termux-native-prefix)
+- [4. 包管理与工具链](#4-包管理与工具链)
+- [5. 网络](#5-网络)
+- [6. Agent-First 能力（我方超出 Termux）](#6-agent-first-能力我方超出-termux)
+- [7. 有意不做（NOT silently skipped，7 项）](#7-有意不做not-silently-skipped7-项)
+- [8. 死层判决（~5000 行，PR#55–#67 平行层）](#8-死层判决5000-行pr5567-平行层)
+- [9. 相关页面](#9-相关页面)
+
+</details>
+
 > `platform/terminal` 与 Termux（app + termux-packages + proot-distro + termux-api）的逐项对照。
 > 来源 `docs/terminal/TERMUX_CAPABILITY_MATRIX.md`（15 节 150+ 项），本页是 Wiki 化精选。
 > 图例：✅ COVERED · 🟡 PARTIAL · ❌ MISSING · 💀 死层 · 🏗️ T82 已补 · 📋 有意不做 · ⛔ 平台限制。
@@ -118,3 +143,13 @@
 
 - [终端 API 契约](Terminal-API-Reference) · [SDK 边界](Terminal-Sdk-Boundary)
 - [Ubuntu 生命周期](Ubuntu-Lifecycle) · [终端性能](Terminal-Performance)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

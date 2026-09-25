@@ -1,5 +1,29 @@
 # 安全与隐私
 
+<div align="center">
+
+**📚 参考** · [🏠 首页](Home) › Security-and-Privacy
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 数据存放位置](#1-数据存放位置)
+- [2. 网络出口（诚实清单）](#2-网络出口诚实清单)
+- [3. 密钥管理建议](#3-密钥管理建议)
+- [4. 能力边界与安全机制](#4-能力边界与安全机制)
+- [5. Root / Shizuku / 无障碍的取舍](#5-root--shizuku--无障碍的取舍)
+- [6. 已知不足（诚实清单）](#6-已知不足诚实清单)
+- [7. 报告安全问题](#7-报告安全问题)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > 一个能读屏、能执行 shell、能记住你做过的每一步的 App，**安全和隐私是产品的一部分而不是附加 PPT**。
 > 本页诚实说明：数据在哪、能力边界在哪、还没做什么。
 
@@ -72,3 +96,13 @@
 
 - [权限执行链](Privilege-Chain) · [记忆生命周期](Memory-Lifecycle) · [工具系统](Tool-System)
 - [Ubuntu rootfs 供给](Ubuntu-Rootfs)（指纹链）· [插件 SDK](Plugin-SDK)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

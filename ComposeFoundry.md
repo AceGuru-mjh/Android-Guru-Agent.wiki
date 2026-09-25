@@ -1,5 +1,26 @@
 # ComposeFoundry
 
+<div align="center">
+
+**🎨 UI & 扩展** · [🏠 首页](Home) › ComposeFoundry
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 它解决什么](#1-它解决什么)
+- [2. 组件](#2-组件)
+- [3. 如何运行](#3-如何运行)
+- [4. 与主 App 的关系](#4-与主-app-的关系)
+- [5. 相关页面](#5-相关页面)
+
+</details>
+
 > `ComposeFoundry/` 是**独立的 Gradle 工程**（有自己的 `settings.gradle.kts`，只含 `:app`），
 > **不参与主构建**。它是"让 LLM 画 UI"的实验场：JSON DSL → 预览 → 人确认后落码。
 
@@ -62,3 +83,13 @@ gradle wrapper --gradle-version 8.10      # 若仓库未锁定 wrapper
 - [界面导航地图](UI-Guide) · [Liquid Glass](Liquid-Glass)
 - [模块地图](Module-Map) —— 为什么它不在 13 个模块里
 - [路线图](Roadmap)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

@@ -1,5 +1,27 @@
 # 插件 SDK
 
+<div align="center">
+
+**🎨 UI & 扩展** · [🏠 首页](Home) › Plugin-SDK
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 契约：`plugin-sdk/plugin-api`](#1-契约plugin-sdkplugin-api)
+- [2. 宿主侧：`plugin-sdk/plugin-host`](#2-宿主侧plugin-sdkplugin-host)
+- [3. 参考实现：`plugins/plugin-workflow`](#3-参考实现pluginsplugin-workflow)
+- [4. 写一个自己的插件（步骤）](#4-写一个自己的插件步骤)
+- [5. 安全边界](#5-安全边界)
+- [6. 相关页面](#6-相关页面)
+
+</details>
+
 > 插件是**独立 APK**，通过 AIDL 导出 `IApexPlugin` 服务；宿主（主 App）经 PackageManager 发现 →
 > 绑定 → 把插件声明的工具桥接进 `ToolRegistry`。适合"能力要独立分发、独立更新、独立沙箱"的场景。
 
@@ -123,3 +145,13 @@ class WorkflowPluginService : Service() {
 - [技能与斜杠命令](Skills-and-Slash-Commands) —— 更轻量的能力包
 - [模块地图](Module-Map) —— `plugin-api` / `plugin-host` 的依赖方向
 - [安全与隐私](Security-and-Privacy)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

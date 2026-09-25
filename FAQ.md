@@ -1,5 +1,35 @@
 # FAQ
 
+<div align="center">
+
+**🚀 入门** · [🏠 首页](Home) › FAQ
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1️⃣ 需要 Root 吗？](#1-需要-root-吗)
+- [2️⃣ 必须配置 API Key 吗？支持哪些模型？](#2-必须配置-api-key-吗支持哪些模型)
+- [3️⃣ 我的 API Key 和记忆数据存在哪？会隐私泄露吗？](#3-我的-api-key-和记忆数据存在哪会隐私泄露吗)
+- [4️⃣ 终端的 Ubuntu 会很费流量 / 存储吗？](#4-终端的-ubuntu-会很费流量--存储吗)
+- [5️⃣ 为什么仓库里没有 gradlew？](#5-为什么仓库里没有-gradlew)
+- [6️⃣ "肌肉记忆"是什么意思？真的省 token 吗？](#6-肌肉记忆是什么意思真的省-token-吗)
+- [7️⃣ 为什么 targetSdk 还是 28？是没人维护吗？](#7-为什么-targetsdk-还是-28是没人维护吗)
+- [8️⃣ 支持哪些 ABI？x86_64 模拟器能跑吗？](#8-支持哪些-abix86_64-模拟器能跑吗)
+- [9️⃣ 为什么 APK 这么大？](#9-为什么-apk-这么大)
+- [🔟 计算器一般的工具（cron/json path/base 转换）为什么自己实现？](#-计算器一般的工具cronjson-pathbase-转换为什么自己实现)
+- [1️⃣1️⃣ 可以商用吗？](#11-可以商用吗)
+- [1️⃣2️⃣ 我想给它加能力，走哪条路？](#12-我想给它加能力走哪条路)
+- [1️⃣3️⃣ 它会不会自己删文件/装应用？](#13-它会不会自己删文件装应用)
+- [1️⃣4️⃣ 后台老是断？](#14-后台老是断)
+
+</details>
+
 > 高频问答。没有答案的问题请提 [Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)。
 
 ## 1️⃣ 需要 Root 吗？
@@ -45,7 +75,7 @@ DeepSeek-R1 / Qwen3-thinking / o 系列 / GLM-Z1 的原生思维链（`reasoning
 
 恰恰相反，这是被战役级注释保护的红线：Android 10（API 29）起禁止应用从私有目录执行二进制，
 Ubuntu rootfs 依赖 execve + ptrace，一旦升级就整个终端链路失效。
-详见 [终端运行时](Terminal-Runtime#为什么必须-targetsdk-28)。
+详见 [终端运行时](Terminal-Runtime#3-为什么必须-targetsdk--28)。
 
 ## 8️⃣ 支持哪些 ABI？x86_64 模拟器能跑吗？
 
@@ -78,10 +108,20 @@ Ubuntu rootfs 依赖 execve + ptrace，一旦升级就整个终端链路失效�
 ## 1️⃣3️⃣ 它会不会自己删文件/装应用？
 
 破坏性工具会经过**风险门**（`RiskAwareToolGate`）要求人工确认；
-想要"先批准计划再执行"用 [Plan 模式](Agent-Engine#六种工作模式)，
+想要"先批准计划再执行"用 [Plan 模式](Agent-Engine#2-六种工作模式agentmode)，
 想要"遇到选择必须问我"用 Assist 模式。
 
 ## 1️⃣4️⃣ 后台老是断？
 
 Android 的永久后台不可达。项目用前台服务 + WorkManager 看门狗 + 开机广播做**诚实降级**的保活，
 受厂商策略限制。真正需要长时间跑的任务建议保持在终端会话或前台。
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

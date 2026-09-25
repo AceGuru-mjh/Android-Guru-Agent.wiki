@@ -1,5 +1,29 @@
 # 设置项参考
 
+<div align="center">
+
+**🚀 入门** · [🏠 首页](Home) › Settings-Reference
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. LLM](#1-llm)
+- [2. Agent](#2-agent)
+- [3. 上下文与工具输出](#3-上下文与工具输出)
+- [4. 终端](#4-终端)
+- [5. 权限相关](#5-权限相关)
+- [6. 记忆（cs-mem）](#6-记忆cs-mem)
+- [7. GitHub](#7-github)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > 设置屏（`ui/screen/settings/` + `SettingsRepository.kt`）里每一项的含义与边界值。
 
 ## 1. LLM
@@ -74,3 +98,13 @@
 
 - [快速开始](Quick-Start) · [LLM 适配层](LLM-Adapter) · [上下文压缩](Context-Compression)
 - [安全与隐私](Security-and-Privacy) · [故障排查](Troubleshooting)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

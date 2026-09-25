@@ -1,5 +1,28 @@
 # 工具总目录
 
+<div align="center">
+
+**🔧 能力** · [🏠 首页](Home) › Tool-Catalog
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. `core:tool-registry`（纯 JVM / 结构化 / 技能 / MCP）](#1-coretool-registry纯-jvm--结构化--技能--mcp)
+- [2. `:app`（需要 Android / Activity 上下文）](#2-app需要-android--activity-上下文)
+- [3. `platform:terminal`（`terminal.*`）](#3-platformterminalterminal)
+- [4. `platform:cs-mem`（记忆召回）](#4-platformcs-mem记忆召回)
+- [5. 运行时注册的（非静态）](#5-运行时注册的非静态)
+- [6. 关于"到底多少个"的口径说明](#6-关于到底多少个的口径说明)
+- [7. 相关页面](#7-相关页面)
+
+</details>
+
 > 一页看全"LLM 能调用什么"。分组按注册位置；口径说明见 §6。
 
 ## 1. `core:tool-registry`（纯 JVM / 结构化 / 技能 / MCP）
@@ -76,3 +99,13 @@
 
 - [工具系统](Tool-System)（契约与执行硬化）· [工具幂等与恢复](Tool-Idempotency-and-Recovery)
 - [终端 API 契约](Terminal-API-Reference) · [浏览器智能体](Browser-Agent) · [插件 SDK](Plugin-SDK)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

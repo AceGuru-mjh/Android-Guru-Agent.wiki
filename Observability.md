@@ -1,5 +1,28 @@
 # 可观测性：日志、追踪与审计
 
+<div align="center">
+
+**🛠️ 工程化** · [🏠 首页](Home) › Observability
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 五条观测通道](#1-五条观测通道)
+- [2. 结构化日志（`core:logging`）](#2-结构化日志corelogging)
+- [3. 工具追踪（`ToolTraceRecorder`）](#3-工具追踪tooltracerecorder)
+- [4. 任务层观测（T76）](#4-任务层观测t76)
+- [5. 终端事件](#5-终端事件)
+- [6. 诊断建议：出问题先看哪里](#6-诊断建议出问题先看哪里)
+- [7. 相关页面](#7-相关页面)
+
+</details>
+
 > 一个能自主执行 25 轮 ReAct、调用上百次工具的系统，没有可观测性就无从排错。
 > 本页汇总项目里所有"能事后复盘"的通道。
 
@@ -73,3 +96,13 @@ ToolTraceSpan(callId, toolId, durationMs, outcome, attempt, argsDigest, errorSlu
 
 - [工具系统](Tool-System)（追踪与熔断）· [任务运行时](Task-Runtime)
 - [终端性能](Terminal-Performance) · [混沌工程](Chaos-Engineering) · [故障排查](Troubleshooting)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

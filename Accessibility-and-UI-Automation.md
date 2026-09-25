@@ -1,5 +1,27 @@
 # 无障碍服务与 UI 自动化
 
+<div align="center">
+
+**🔧 能力** · [🏠 首页](Home) › Accessibility-and-UI-Automation
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 组件](#1-组件)
+- [2. 能力矩阵](#2-能力矩阵)
+- [3. 已知风险与修复](#3-已知风险与修复)
+- [4. 安全：为什么 cs-mem 必须有免疫系统](#4-安全为什么-cs-mem-必须有免疫系统)
+- [5. 排错](#5-排错)
+- [6. 相关页面](#6-相关页面)
+
+</details>
+
 > `ui_tap` / `ui_swipe` / `ui_dump` / `input_text` 与 cs-mem 的屏幕感知，全部建立在
 > **无障碍服务**之上。这是本项目能力最大、也最需要克制的一块。
 
@@ -51,3 +73,13 @@
 
 - [权限执行链](Privilege-Chain) · [cs-mem 认知记忆](cs-mem) · [工具系统](Tool-System)
 - [安全与隐私](Security-and-Privacy)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

@@ -1,5 +1,30 @@
 # 任务编排器
 
+<div align="center">
+
+**🧠 Agent 内核** · [🏠 首页](Home) › Task-Orchestrator
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 为什么需要它](#1-为什么需要它)
+- [2. 组件地图](#2-组件地图)
+- [3. 任务状态机（真实转移）](#3-任务状态机真实转移)
+- [4. 批量执行引擎（`BatchExecutionEngine`）](#4-批量执行引擎batchexecutionengine)
+- [5. 失败分类与恢复](#5-失败分类与恢复)
+- [6. 循环检测（`LoopDetector`）](#6-循环检测loopdetector)
+- [7. 任务持久化与历史](#7-任务持久化与历史)
+- [8. 调试建议](#8-调试建议)
+- [9. 相关页面](#9-相关页面)
+
+</details>
+
 > 当任务复杂到"一次 ReAct 循环说不完"时，就上 `DefaultTaskOrchestrator`：
 > **任务状态机 + 批量执行引擎 + 失败分类恢复 + 循环检测 + 用户交互门**。
 > 本文记录真实的代码级转移与组件职责。
@@ -92,7 +117,7 @@ stateDiagram-v2
 
 ## 4. 批量执行引擎（`BatchExecutionEngine`）
 
-与工具层的 `ToolBatchRunner`（见 [工具系统](Tool-System#5-toolbatchrunneranthropic-cu-批量语义)）互补：
+与工具层的 `ToolBatchRunner`（见 [工具系统](Tool-System#25-toolbatchrunneranthropic-cu-批量语义)）互补：
 
 - 语义：**严格顺序 + 首错即停**，未执行步骤统一返回契约原文
   `"Not executed: an earlier action in this turn failed."`；
@@ -149,3 +174,13 @@ flowchart LR
 - [上下文压缩](Context-Compression) —— 共享的水位防线
 - [工具系统](Tool-System) —— 批量/重试/熔断的落点在工具层
 - [测试体系](Testing) —— 编排器有 6 大类测试套件
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

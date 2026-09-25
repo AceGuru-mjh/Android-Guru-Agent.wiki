@@ -1,5 +1,29 @@
 # 记忆系统调研与差距分析
 
+<div align="center">
+
+**💡 记忆** · [🏠 首页](Home) › Memory-Research
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 管线与六大子系统（对照基线）](#1-管线与六大子系统对照基线)
+- [2. 逐家结论](#2-逐家结论)
+- [3. 两引擎同病（W3 / W4）](#3-两引擎同病w3--w4)
+- [4. 记忆侧四项修复（M1–M4）](#4-记忆侧四项修复m1m4)
+- [5. 缺口 #9：拓扑迁移的完整规格](#5-缺口-9拓扑迁移的完整规格)
+- [6. 差异化结论](#6-差异化结论)
+- [7. Backlog（按收益排序）](#7-backlog按收益排序)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > 对标 8 个业界项目（MemGPT/Letta、Mem0、A-MEM、Zep/Graphiti、Voyager、Claude Code、OpenHands、SWE-agent），
 > 逐条映射到 `platform/cs-mem` 与 `core/agent-engine` 的真实代码符号。
 > 来源：`docs/memory-and-workflow-research.md`、`docs/cs-mem-gaps-spec.md`。
@@ -99,3 +123,13 @@ MigrationMapEntity(
 
 - [cs-mem 认知记忆](cs-mem) · [记忆生命周期](Memory-Lifecycle)
 - [路线图](Roadmap) · [深度文档索引](Docs-Index)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

@@ -1,5 +1,29 @@
 # LLM 适配层
 
+<div align="center">
+
+**🔧 能力** · [🏠 首页](Home) › LLM-Adapter
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 组件地图](#1-组件地图)
+- [2. `LlmConfig`：连接与采样](#2-llmconfig连接与采样)
+- [3. 多模型运行时（T72）](#3-多模型运行时t72)
+- [4. 流式实现要点（`StreamingOpenAiClient`）](#4-流式实现要点streamingopenaiclient)
+- [5. 数据结构速查](#5-数据结构速查)
+- [6. 未配置 LLM 时的行为](#6-未配置-llm-时的行为)
+- [7. 排错](#7-排错)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > `core:llm-adapter` 只做一件事：**说 OpenAI 兼容方言**。自研 SSE 解析，不引任何厂商 SDK。
 > BYO-LLM：端点、Key、模型全部由用户自带（含局域网 Ollama）。
 
@@ -120,7 +144,17 @@ data class ToolCall(val id: String, val name: String, val arguments: String, val
 
 ## 8. 相关页面
 
-- [Agent 引擎](Agent-Engine#双层思考深度正交) —— `ThinkingLevel` vs `ReasoningEffort`
+- [Agent 引擎](Agent-Engine#3-双层思考深度正交) —— `ThinkingLevel` vs `ReasoningEffort`
 - [上下文压缩](Context-Compression) —— 窗口预算来源
 - [工具系统](Tool-System) —— `ToolDefinition` 从 schema DSL 渲染
 - [安全与隐私](Security-and-Privacy) —— Key 存放在哪
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

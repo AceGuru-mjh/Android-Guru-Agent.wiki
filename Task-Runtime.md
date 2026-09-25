@@ -1,5 +1,33 @@
 # 任务运行时与持久化（T76）
 
+<div align="center">
+
+**🧠 Agent 内核** · [🏠 首页](Home) › Task-Runtime
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 为什么需要它](#1-为什么需要它)
+- [2. 架构决策（D-1 ~ D-4）](#2-架构决策d-1--d-4)
+- [3. 四层数据模型](#3-四层数据模型)
+- [4. 持久层状态机（11 态）](#4-持久层状态机11-态)
+- [5. Checkpoint：只在生命周期边界，绝不按 token](#5-checkpoint只在生命周期边界绝不按-token)
+- [6. 终态仲裁](#6-终态仲裁)
+- [7. pause / resume / cancel / retry](#7-pause--resume--cancel--retry)
+- [8. 崩溃恢复流程](#8-崩溃恢复流程)
+- [9. 压缩兼容（N-9）](#9-压缩兼容n-9)
+- [10. 配置快照](#10-配置快照)
+- [11. 可观测性](#11-可观测性)
+- [12. 相关页面](#12-相关页面)
+
+</details>
+
 > 直连引擎与编排器负责"跑一轮"，**TaskRuntime** 负责"跑一个跨进程重启仍能续的长任务"：
 > 持久化 Task 模型、Checkpoint、暂停/恢复/取消/重试、崩溃恢复、工具幂等。
 > 来源：`docs/task-execution-architecture.md`、`docs/T76_ADR.md`、`docs/T76_ARCHITECTURE_AUDIT.md`。
@@ -159,3 +187,13 @@ flowchart TD
 
 - [任务编排器](Task-Orchestrator)（运行时层状态机）· [Agent 模式](Agent-Modes)
 - [工具幂等与恢复](Tool-Idempotency-and-Recovery) · [上下文压缩](Context-Compression)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

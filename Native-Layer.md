@@ -1,5 +1,28 @@
 # 原生层：C++ / JNI / NDK
 
+<div align="center">
+
+**🖥️ 终端 & Linux** · [🏠 首页](Home) › Native-Layer
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 构建](#1-构建)
+- [2. 三个文件各自负责什么](#2-三个文件各自负责什么)
+- [3. 关键能力](#3-关键能力)
+- [4. 曾有的缺陷（T81 N-1 ~ N-5）](#4-曾有的缺陷t81-n-1--n-5)
+- [5. host 测试](#5-host-测试)
+- [6. 与 rootfs / PRoot 的分工](#6-与-rootfs--proot-的分工)
+- [7. 相关页面](#7-相关页面)
+
+</details>
+
 > `platform/terminal/src/main/cpp` 是终端真实性的来源：**真 forkpty、真进程组、真窗口大小信号**。
 > 本页讲构建、模块职责、已知缺陷与 host 测试。
 
@@ -67,3 +90,13 @@ native host 套件（真实 forkpty）= T81 全量 + T82 fg-signal 新用例 →
 
 - [终端运行时](Terminal-Runtime) · [PRoot 二进制溯源](PRoot-Binaries)
 - [终端迁移](Terminal-Migration) · [从源码构建](Build-from-Source)（NDK 27）
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

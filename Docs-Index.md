@@ -1,5 +1,30 @@
 # 深度文档索引
 
+<div align="center">
+
+**🛠️ 工程化** · [🏠 首页](Home) › Docs-Index
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 架构与设计](#1-架构与设计)
+- [2. 工具系统](#2-工具系统)
+- [3. 终端 / PRoot / Ubuntu](#3-终端--proot--ubuntu)
+- [4. 记忆系统 cs-mem](#4-记忆系统-cs-mem)
+- [5. 浏览器自动化](#5-浏览器自动化)
+- [6. UI 审计](#6-ui-审计)
+- [7. 审计 / 混沌工程 / 测试](#7-审计--混沌工程--测试)
+- [8. 任务交付报告（T7x 系列）](#8-任务交付报告t7x-系列)
+- [9. 资源](#9-资源)
+
+</details>
+
 > Wiki 讲"怎么用 / 怎么改 / 为什么"；仓库 `docs/` 保存**原始设计稿、审计与交付报告**。
 > 本页是这 37 篇 markdown 的分类目录（均为仓库内相对路径）。
 
@@ -90,3 +115,13 @@
 > [!TIP]
 > 想查某个特性"当初为什么这样做"，先看这里的 ADR / 交付报告；
 > 想知道"现在该怎么写"，看 Wiki；两份不一致时以**代码**为准，欢迎提 Issue 修正 Wiki。
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

@@ -1,5 +1,28 @@
 # 数据模型速查
 
+<div align="center">
+
+**🏗️ 架构** · [🏠 首页](Home) › Data-Models
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. cs-mem：Room `MemoryGraphDatabase`（schema v3）](#1-cs-memroom-memorygraphdatabaseschema-v3)
+- [2. 任务：`FileTaskStore`（schema v1）](#2-任务filetaskstoreschema-v1)
+- [3. 终端会话：`SessionRecord`（schema v3）](#3-终端会话sessionrecordschema-v3)
+- [4. Skill manifest（`apex-skill-v1`）](#4-skill-manifestapex-skill-v1)
+- [5. Shortcut 定义（`shortcut.*`）](#5-shortcut-定义shortcut)
+- [6. Plugin 契约（`PluginMetadata` / `PluginToolDescriptor`）](#6-plugin-契约pluginmetadata--plugintooldescriptor)
+- [7. 相关页面](#7-相关页面)
+
+</details>
+
 > 一页看全项目里持久化的结构：Room 记忆库、任务存储、会话记录、技能 manifest、迁移表。
 
 ## 1. cs-mem：Room `MemoryGraphDatabase`（schema v3）
@@ -84,3 +107,13 @@ PluginToolDescriptor(id, name, description, parametersSchema)
 
 - [cs-mem 认知记忆](cs-mem) · [任务运行时](Task-Runtime)
 - [技能与斜杠命令](Skills-and-Slash-Commands) · [插件 SDK](Plugin-SDK) · [终端 API 契约](Terminal-API-Reference)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

@@ -1,5 +1,26 @@
 # 工具幂等分类与恢复决策
 
+<div align="center">
+
+**🔧 能力** · [🏠 首页](Home) › Tool-Idempotency-and-Recovery
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 四类幂等性](#1-四类幂等性)
+- [2. 恢复决策矩阵（`RecoveryPolicy.decideForOperation`）](#2-恢复决策矩阵recoverypolicydecideforoperation)
+- [3. 与 journal / checkpoint 的配合](#3-与-journal--checkpoint-的配合)
+- [4. 为什么"成功也要 SKIP"](#4-为什么成功也要-skip)
+- [5. 相关页面](#5-相关页面)
+
+</details>
+
 > 长任务被打断后，"这个操作到底做没做"必须能回答。T76 为此建立了
 > **`ToolExecutionPolicy`（80 个工具的幂等分类）+ `RecoveryPolicy`（恢复决策矩阵）**。
 > 与 [任务运行时](Task-Runtime) 的 journal 配合使用。
@@ -78,3 +99,13 @@ flowchart LR
 
 - [任务运行时与持久化](Task-Runtime) · [工具系统](Tool-System)
 - [混沌工程与崩溃审计](Chaos-Engineering)（同类"中断后正确性"问题）
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

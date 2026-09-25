@@ -1,5 +1,30 @@
 # 终端运行时
 
+<div align="center">
+
+**🖥️ 终端 & Linux** · [🏠 首页](Home) › Terminal-Runtime
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 分层实现](#1-分层实现)
+- [2. 一次 `apt install` 的数据流](#2-一次-apt-install-的数据流)
+- [3. 为什么必须 `targetSdk = 28`](#3-为什么必须-targetsdk--28)
+- [4. PRoot 沙箱的能力边界](#4-proot-沙箱的能力边界)
+- [5. 语义状态机（给 Agent 用的抽象）](#5-语义状态机给-agent-用的抽象)
+- [6. 暴露给 LLM 的 `terminal.*` 工具（18 个）](#6-暴露给-llm-的-terminal-工具18-个)
+- [7. 典型命令（给 Agent 的示例）](#7-典型命令给-agent-的示例)
+- [8. 排错](#8-排错)
+- [9. 相关页面](#9-相关页面)
+
+</details>
+
 > `platform:terminal` 在手机上供给并运行一个**真实的 Ubuntu 24.04 用户态 Linux**：
 > 官方 rootfs + PRoot 用户态沙箱 + 原生 C++ PTY + 自研 VT100 模拟器 + Ubuntu 生命周期编排 + `apt` 包管理。
 
@@ -100,7 +125,7 @@ terminal.ubuntu.ensure（T82）  terminal.ubuntu.status（T82）
 
 > [!NOTE]
 > 终端工具遵循 SDK 边界约束：`:terminal-emulator` 不允许依赖 `:platform:terminal`，
-> 详见 [VT100/ANSI 模拟器](Terminal-Emulator#边界约束)。
+> 详见 [VT100/ANSI 模拟器](Terminal-Emulator#1-边界约束)。
 
 ## 7. 典型命令（给 Agent 的示例）
 
@@ -131,3 +156,13 @@ terminal.close()
 - [VT100/ANSI 模拟器](Terminal-Emulator) —— 屏幕是怎么画出来的
 - [工具系统](Tool-System) —— 终端工具在全量工具里的位置
 - [测试体系](Testing) —— 含真 Ubuntu E2E 测试
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

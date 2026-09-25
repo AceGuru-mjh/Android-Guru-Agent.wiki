@@ -1,5 +1,29 @@
 # 持久化与后台保活
 
+<div align="center">
+
+**🛠️ 工程化** · [🏠 首页](Home) › Persistence-and-Background
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 组件](#1-组件)
+- [2. 前台服务合规性](#2-前台服务合规性)
+- [3. WorkManager 约束（梦境渲染）](#3-workmanager-约束梦境渲染)
+- [4. 持久化存储的四种形态](#4-持久化存储的四种形态)
+- [5. 恢复语义（诚实）](#5-恢复语义诚实)
+- [6. 已知限制](#6-已知限制)
+- [7. 排错](#7-排错)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > Android 上"永久后台"不可达。本项目的姿态是**诚实降级**：
 > 用前台服务 + WorkManager 看门狗做能承诺的部分，并对不能承诺的部分明说。
 
@@ -74,3 +98,13 @@
 
 - [任务运行时](Task-Runtime) · [记忆生命周期](Memory-Lifecycle)
 - [终端迁移](Terminal-Migration) · [混沌工程](Chaos-Engineering) · [故障排查](Troubleshooting)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

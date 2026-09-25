@@ -1,5 +1,32 @@
 # 终端 API 契约（P60 冻结）
 
+<div align="center">
+
+**🖥️ 终端 & Linux** · [🏠 首页](Home) › Terminal-API-Reference
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 分层与生命周期链](#1-分层与生命周期链)
+- [2. Terminal（root）API](#2-terminalrootapi)
+- [3. TerminalSession API](#3-terminalsession-api)
+- [4. JobHandle API](#4-jobhandle-api)
+- [5. 错误模型（9 个码）](#5-错误模型9-个码)
+- [6. 观察协议与游标](#6-观察协议与游标)
+- [7. 线程与重入契约](#7-线程与重入契约)
+- [8. 后端契约](#8-后端契约)
+- [9. Workspace 与 User Home（T75）](#9-workspace-与-user-homet75)
+- [10. 最小示例](#10-最小示例)
+- [11. 相关页面](#11-相关页面)
+
+</details>
+
 > 终端对外暴露一套**冻结于 P60（API Version 1.0）**的公共 API。来源 `docs/terminal-api.md`。
 > 冻结规则：**允许 ADD（可选字段/新能力）**，谨慎改语义，**禁止删除 API / 改参数含义 / 向 Agent 暴露 PID、PTY、Process**。
 
@@ -131,3 +158,13 @@ s.close()          # 幂等
 
 - [终端运行时](Terminal-Runtime) · [SDK 边界](Terminal-Sdk-Boundary) · [Termux 能力矩阵](Termux-Capability-Matrix)
 - [Ubuntu 生命周期](Ubuntu-Lifecycle) · [终端性能](Terminal-Performance)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

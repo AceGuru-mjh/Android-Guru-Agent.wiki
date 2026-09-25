@@ -1,5 +1,29 @@
 # CI 流水线
 
+<div align="center">
+
+**🛠️ 工程化** · [🏠 首页](Home) › CI-Pipelines
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 总览](#1-总览)
+- [2. `ci.yml` 三个 Job](#2-ciyml-三个-job)
+- [3. `apk.yml`（发布）](#3-apkyml发布)
+- [4. `quality-gate.yml`](#4-quality-gateyml)
+- [5. `pr-labeler.yml`](#5-pr-labeleryml)
+- [6. 本地复现 CI 的最快路径](#6-本地复现-ci-的最快路径)
+- [7. CI 不保证什么](#7-ci-不保证什么)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > 四条 workflow，全部在 `.github/workflows/`。核心思路：**没有 Android SDK 也能快速验证内核**（静态分析 job），
 > 重型 job 才装 SDK。
 
@@ -101,3 +125,13 @@ scripts/fetch_rootfs.sh --check
 
 - [质量门禁](Quality-Gates) · [仓库脚本](Scripts) · [测试体系](Testing)
 - [从源码构建](Build-from-Source) · [Contributing](Contributing)（CI 全绿是硬门禁）
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

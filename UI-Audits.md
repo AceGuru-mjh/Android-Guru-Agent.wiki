@@ -1,5 +1,29 @@
 # UI 审计与质量清单
 
+<div align="center">
+
+**🎨 UI & 扩展** · [🏠 首页](Home) › UI-Audits
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 总体评价：五个"零"](#1-总体评价五个零)
+- [2. 9 项高优先级](#2-9-项高优先级)
+- [3. 中优先级代表项](#3-中优先级代表项)
+- [4. 附录扫描统计（可直接做基线表）](#4-附录扫描统计可直接做基线表)
+- [5. 亮点（正面事实，值得保持）](#5-亮点正面事实值得保持)
+- [6. 修复路线图](#6-修复路线图)
+- [7. 未能执行的检查项（诚实声明）](#7-未能执行的检查项诚实声明)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > 7 个 Compose 屏 + 14 个共享组件 + 主题/资源 + 悬浮窗 UI，逐行约 **12,000 行**，
 > 共 **45 项问题（高 9 / 中 22 / 低 14）**。来源 `docs/ui-quality-audit-2026-08-27.md`（基线 `main@e34c176`）。
 > 这是"想改 UI 的人"最有价值的一页。
@@ -83,3 +107,13 @@
 
 - [界面导航地图](UI-Guide) · [Liquid Glass](Liquid-Glass) · [流水线输出 UI](Pipeline-Output-UI)
 - [混沌工程与崩溃审计](Chaos-Engineering) · [深度文档索引](Docs-Index)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

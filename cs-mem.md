@@ -1,5 +1,30 @@
 # cs-mem 认知记忆
 
+<div align="center">
+
+**💡 记忆** · [🏠 首页](Home) › cs-mem
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 管线全景](#1-管线全景)
+- [2. 记忆的两种形态](#2-记忆的两种形态)
+- [3. 关键组件](#3-关键组件)
+- [4. 存储演进（schema v3）](#4-存储演进schema-v3)
+- [5. 差分摄取到底省了什么](#5-差分摄取到底省了什么)
+- [6. 0 token 的旁路回放是怎么发生的](#6-0-token-的旁路回放是怎么发生的)
+- [7. 记忆里的"免疫"与安全](#7-记忆里的免疫与安全)
+- [8. 调试 / 观测入口](#8-调试--观测入口)
+- [9. 相关页面](#9-相关页面)
+
+</details>
+
 > `platform/cs-mem` 是本项目的**差异化核心**。它不是"给 LLM 塞一段历史",
 > 而是一套把**屏幕感知转化为可复用程序性记忆**的完整管线。
 > 对标调研见 `docs/memory-and-workflow-research.md`（MemGPT/Letta、Mem0、A-MEM、Zep/Graphiti、Voyager）。
@@ -114,7 +139,7 @@ sequenceDiagram
 
 ## 7. 记忆里的"免疫"与安全
 
-见 [记忆生命周期](Memory-Lifecycle#3-免疫-memoryimmunesystem)：摄取前检查悬浮窗覆盖、
+见 [记忆生命周期](Memory-Lifecycle#3-免疫memoryimmunesystem)：摄取前检查悬浮窗覆盖、
 敏感词分级、结构完整性、包名可信分级，可疑指纹进隔离区（Quarantine）。
 
 ## 8. 调试 / 观测入口
@@ -131,3 +156,13 @@ sequenceDiagram
 - [工具系统](Tool-System) —— 3 个记忆召回工具的注册位置
 - [Agent 引擎](Agent-Engine) —— 谁把轨迹交给 `TraceDistiller`
 - [测试体系](Testing) —— cs-mem 的 3 类测试锁定了哪些行为
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

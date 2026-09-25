@@ -1,5 +1,30 @@
 # 故障排查
 
+<div align="center">
+
+**📚 参考** · [🏠 首页](Home) › Troubleshooting
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [0. 三步快速定位法](#0-三步快速定位法)
+- [1. LLM 相关](#1-llm-相关)
+- [2. 权限 / 设备能力](#2-权限--设备能力)
+- [3. 终端 / Ubuntu](#3-终端--ubuntu)
+- [4. 记忆（cs-mem）](#4-记忆cs-mem)
+- [5. UI / 视觉](#5-ui--视觉)
+- [6. 构建 / CI](#6-构建--ci)
+- [7. 报告问题时的必备信息](#7-报告问题时的必备信息)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > 按症状查。每条给出"先看什么 → 再做什么"。没有覆盖的情况欢迎提 Issue 并附上**运行日志屏**导出。
 
 ## 0. 三步快速定位法
@@ -33,7 +58,7 @@
 
 | 现象 | 排查 |
 |------|------|
-| `execve: permission denied` | [targetSdk 28 红线](Terminal-Runtime#为什么必须-targetsdk-28)；或装的是没带内置 rootfs 的包 |
+| `execve: permission denied` | [targetSdk 28 红线](Terminal-Runtime#3-为什么必须-targetsdk--28)；或装的是没带内置 rootfs 的包 |
 | 一直卡在 rootfs 供给 | 内置版应完全离线；若用了按需下载，检查网络与磁盘剩余空间 |
 | `apt` 无法解析域名 | rootfs 内 `resolv.conf`；宿主网络是否可用 |
 | 终端输出乱码 / 方框字 | 需要支持 box-drawing 的等宽字体；检查 Compose 渲染层字体设置 |
@@ -86,3 +111,13 @@
 
 - [FAQ](FAQ) · [权限执行链](Privilege-Chain) · [终端运行时](Terminal-Runtime)
 - [记忆生命周期](Memory-Lifecycle) · [质量门禁](Quality-Gates) · [从源码构建](Build-from-Source)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

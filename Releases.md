@@ -1,5 +1,28 @@
 # 版本、发布与获取
 
+<div align="center">
+
+**🛠️ 工程化** · [🏠 首页](Home) › Releases
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 版本历史（近期主线）](#1-版本历史近期主线)
+- [2. 三种获取途径](#2-三种获取途径)
+- [3. APK 变体](#3-apk-变体)
+- [4. 发布工作流（`apk.yml`）](#4-发布工作流apkyml)
+- [5. 内置 rootfs 对体积的影响](#5-内置-rootfs-对体积的影响)
+- [6. 升级注意事项](#6-升级注意事项)
+- [7. 相关页面](#7-相关页面)
+
+</details>
+
 > 当前版本 **`1.2.0`**（versionCode **4**），状态 active · alpha，License **TBD**。
 
 ## 1. 版本历史（近期主线）
@@ -56,9 +79,19 @@ workflow_dispatch（可选 build_type）+ push 分支/tag
 
 - **记忆库**：Room 升级必须显式提供 `Migration`（仅降级允许 destructive），保护长期记忆；
 - **rootfs 指纹**：三处 sha256 必须一致（脚本表 / `rootfs-bundle.sha256` / `BundledRootfsSource.kt`）；
-- **targetSdk**：不会升到 29+，原因见 [终端运行时](Terminal-Runtime#为什么必须-targetsdk-28)。
+- **targetSdk**：不会升到 29+，原因见 [终端运行时](Terminal-Runtime#3-为什么必须-targetsdk--28)。
 
 ## 7. 相关页面
 
 - [从源码构建](Build-from-Source) · [CI 流水线](CI-Pipelines) · [Ubuntu rootfs 供给](Ubuntu-Rootfs)
 - [路线图](Roadmap) · [FAQ](FAQ)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

@@ -1,5 +1,29 @@
 # Liquid Glass 设计系统
 
+<div align="center">
+
+**🎨 UI & 扩展** · [🏠 首页](Home) › Liquid-Glass
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 四条设计原则](#1-四条设计原则)
+- [2. 架构](#2-架构)
+- [3. 七档 GlassStyle](#3-七档-glassstyle)
+- [4. 组件清单（`com.apex.agent.ui.glass`）](#4-组件清单comapexagentuiglass)
+- [5. 已玻璃化 / 明确不玻璃化](#5-已玻璃化--明确不玻璃化)
+- [6. 性能设计](#6-性能设计)
+- [7. 如何验收 / 如何新增玻璃组件](#7-如何验收--如何新增玻璃组件)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > **Selective Liquid Glass UI**：普通 Android UI + 精确使用的玻璃组件 + 自然层级 +
 > 轻微动态材质 + 高性能 —— 而不是"整个 App → 透明 → blur → 一坨玻璃"。
 > 组件位于 `com.apex.agent.ui.glass`，底层唯一依赖 [Haze 1.4.0](https://github.com/chrisbanes/haze)。
@@ -117,3 +141,13 @@ Normal 0 / Focused 0.35 / Selected 0.55 / Pressed 1  → 140ms 单向激活动�
 - [界面导航地图](UI-Guide) —— 玻璃组件都在哪些屏
 - [Module Map](Module-Map) —— `ui/glass` 在 `:app` 里的位置
 - [PERF 笔记](Docs-Index) —— 性能相关深入文档
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

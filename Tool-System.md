@@ -1,5 +1,28 @@
 # 工具系统 v2 / v3
 
+<div align="center">
+
+**🔧 能力** · [🏠 首页](Home) › Tool-System
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [0. 一眼看懂](#0-一眼看懂)
+- [1. v2：结构化工具契约](#1-v2结构化工具契约)
+- [2. v3：执行硬化八层](#2-v3执行硬化八层)
+- [3. 工具清单（按模块分组）](#3-工具清单按模块分组)
+- [4. 如何新增一个工具](#4-如何新增一个工具)
+- [5. MCP 接入](#5-mcp-接入)
+- [6. 相关页面](#6-相关页面)
+
+</details>
+
 > 工具是 LLM 触达系统能力的**唯一出口**。v2 回答"工具是什么"（schema / 元数据 / 风险），
 > v3 回答"工具在真实 Agent 循环里如何不死、不炸、可观测"。
 > 本文是 [docs/tool-system-v2.md](https://github.com/AceGuru-mjh/Android-Guru-Agent/blob/main/docs/tool-system-v2.md)
@@ -196,7 +219,7 @@ CLOSED ──N 连败──▶ OPEN ──冷却结束──▶ HALF_OPEN（单�
 `terminal.create / run / write / observe / snapshot / wait / resize / signal / close /
 workspaces / backends / linux_bootstrap / linux_status / linux_packages / linux_network /
 ubuntu_install`，以及 T82 新增的 `terminal.ubuntu.ensure` / `terminal.ubuntu.status`。
-详见 [终端运行时](Terminal-Runtime#6暴露给-llm-的-terminal-工具)。
+详见 [终端运行时](Terminal-Runtime#6-暴露给-llm-的-terminal-工具18-个)。
 
 ### 3.4 `platform:cs-mem`（3 个记忆召回）
 
@@ -243,3 +266,13 @@ flowchart TD
 - [技能与斜杠命令](Skills-and-Slash-Commands) —— 工具的上一层层封装
 - [cs-mem 认知记忆](cs-mem) —— 记忆工具能被 recalled
 - [测试体系](Testing) —— 工具层测试要求
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

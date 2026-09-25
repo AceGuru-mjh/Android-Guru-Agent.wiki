@@ -1,5 +1,26 @@
 # 模块地图
 
+<div align="center">
+
+**🏗️ 架构** · [🏠 首页](Home) › Module-Map
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 一张表看懂 13 个模块](#1-一张表看懂-13-个模块)
+- [2. 依赖方向（谁可以依赖谁）](#2-依赖方向谁可以依赖谁)
+- [3. 各模块细节](#3-各模块细节)
+- [4. 「我该改哪个模块」反查表](#4-我该改哪个模块反查表)
+- [5. 构建要点](#5-构建要点)
+
+</details>
+
 > 13 个 Gradle 模块，全部登记在根 `settings.gradle.kts`（`rootProject.name = "apex-agent"`）。
 > 本页给出**每个模块的职责、关键类、依赖与被依赖方向**，以及"我该改哪里"的反查表。
 
@@ -178,3 +199,13 @@ app/src/main/kotlin/com/apex/agent/
 | 原生构建 | NDK CMake 3.22.1，`-std=c++17 -Wall -Wextra -O2`，`-DANDROID_STL=c++_shared` |
 | 特殊打包 | `useLegacyPackaging = true`（rootfs 必须解压到 nativeLibraryDir 才能 exec）+ `keepDebugSymbols` 跳过 llvm-strip |
 | wrapper | 仓库**未锁定** gradlew，需本机 `gradle wrapper --gradle-version 8.10` 生成，或看 CI 步骤 |
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

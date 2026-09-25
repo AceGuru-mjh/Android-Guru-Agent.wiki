@@ -1,5 +1,29 @@
 # Agent 引擎
 
+<div align="center">
+
+**🧠 Agent 内核** · [🏠 首页](Home) › Agent-Engine
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 两条执行路径](#1-两条执行路径)
+- [2. 六种工作模式（`AgentMode`）](#2-六种工作模式agentmode)
+- [3. 双层思考深度（正交）](#3-双层思考深度正交)
+- [4. 事件流契约（`AgentEvent`）](#4-事件流契约agentevent)
+- [5. ReAct 循环的边界与安全](#5-react-循环的边界与安全)
+- [6. 配置清单（`AgentConfig`）](#6-配置清单agentconfig)
+- [7. 扩展指南](#7-扩展指南)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > `core:agent-engine` 是整个项目的心脏：**六模式流式 ReAct 循环 + 编排路径**，
 > 输出统一的 `AgentEvent` 事件流给 UI 渲染。本文讲模式、思考深度、事件契约、
 > 循环边界与"我该怎么扩展"。
@@ -144,3 +168,13 @@ flowchart LR
 - [工具系统](Tool-System) —— 引擎的手
 - [LLM 适配层](LLM-Adapter) —— 引擎的嘴
 - [cs-mem 认知记忆](cs-mem) —— 引擎的记忆
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

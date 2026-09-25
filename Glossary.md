@@ -1,5 +1,27 @@
 # 术语速查
 
+<div align="center">
+
+**🚀 入门** · [🏠 首页](Home) › Glossary
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [记忆（cs-mem）](#记忆cs-mem)
+- [Agent 与执行](#agent-与执行)
+- [终端与 Linux](#终端与-linux)
+- [权限与扩展](#权限与扩展)
+- [UI](#ui)
+- [工程化](#工程化)
+
+</details>
+
 > 项目里出现的高频黑话，一句话解释。点链接可跳到完整解释页。
 
 ## 记忆（cs-mem）
@@ -23,7 +45,7 @@
 | 术语 | 一句话解释 |
 |------|-----------|
 | **ReAct** | Reasoning + Acting 循环：思考 → 行动 → 观察 → 再思考 |
-| **Build / Plan / Spec / Reflect / Assist / Custom** | [六种 Agent 模式](Agent-Engine#六种工作模式) |
+| **Build / Plan / Spec / Reflect / Assist / Custom** | [六种 Agent 模式](Agent-Engine#2-六种工作模式agentmode) |
 | **ThinkingLevel / ReasoningEffort** | [双层思考深度](Agent-Engine#3-双层思考深度正交)：提示词思考 / 模型原生思考 |
 | **reasoning_content** | 推理模型返回的原生思维链流式字段（`delta.reasoning_content`） |
 | **编排器 / Orchestrator** | 复杂任务的那条执行路径，见 [任务编排器](Task-Orchestrator) |
@@ -73,3 +95,13 @@
 > [!NOTE]
 > 术语以代码为准。发现 Wiki 与代码不一致，欢迎提
 > [Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues) 纠正。
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

@@ -1,5 +1,28 @@
 # 从源码构建
 
+<div align="center">
+
+**🛠️ 工程化** · [🏠 首页](Home) › Build-from-Source
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 前置条件](#1-前置条件)
+- [2. 第一次构建](#2-第一次构建)
+- [3. 常用构建命令](#3-常用构建命令)
+- [4. 内置 Ubuntu rootfs 的两种来源](#4-内置-ubuntu-rootfs-的两种来源)
+- [5. 构建配置里的"为什么"](#5-构建配置里的为什么)
+- [6. 常见构建失败](#6-常见构建失败)
+- [7. 相关页面](#7-相关页面)
+
+</details>
+
 > 主线 Gradle 8.10 + JDK 17 + Android SDK 35 + NDK 27（terminal 原生层需要）。
 > 仓库**未锁定 wrapper**，这是刻意的（避免 wrapper jar 进 git），但第一次要现场生成。
 
@@ -65,7 +88,7 @@ chmod +x gradlew
 
 | 配置 | 位置 | 原因 |
 |------|------|------|
-| `targetSdk = 28` | `app/build.gradle.kts` | 见 [终端运行时](Terminal-Runtime#为什么必须-targetsdk-28) |
+| `targetSdk = 28` | `app/build.gradle.kts` | 见 [终端运行时](Terminal-Runtime#3-为什么必须-targetsdk--28) |
 | `ExpiredTargetSdkVersion` lint 关闭 | 同上 | 我们知道它过期，注释里写明了理由 |
 | `useLegacyPackaging = true` | terminal + app | `.so`（含 rootfs 归档）必须解压才能 exec/读取 |
 | `keepDebugSymbols += "**/libubuntu-rootfs.so"` | 同上 | 防止 `llvm-strip` 损坏归档 |
@@ -89,3 +112,13 @@ chmod +x gradlew
 
 - [CI 流水线](CI-Pipelines) · [质量门禁](Quality-Gates) · [仓库脚本](Scripts)
 - [Ubuntu rootfs 供给](Ubuntu-Rootfs) · [测试体系](Testing)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

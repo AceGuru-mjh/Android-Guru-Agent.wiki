@@ -1,5 +1,29 @@
 # Ubuntu 产品生命周期（T82）
 
+<div align="center">
+
+**🖥️ 终端 & Linux** · [🏠 首页](Home) › Ubuntu-Lifecycle
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. Phase 0 审计发现的四个断点](#1-phase-0-审计发现的四个断点)
+- [2. 状态机](#2-状态机)
+- [3. 六大 API](#3-六大-api)
+- [4. 五处产品层接线](#4-五处产品层接线)
+- [5. 五条设计决策](#5-五条设计决策)
+- [6. Agent 决策字段（`terminal.ubuntu.ensure` / `.status`）](#6-agent-决策字段terminalubuntuensure--status)
+- [7. 测试与验证](#7-测试与验证)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > T72–T81 已交付完整的 Ubuntu **安装基础设施**，但产品层有 4 个断点。
 > T82 交付 `UbuntuLifecycleCoordinator` 把 Install → Bootstrap → Capability → Repair → READY → Terminal → Agent → UI 串起来。
 > 来源：`docs/ubuntu-lifecycle.md`、`docs/T82_FINAL_REPORT.md`。
@@ -101,3 +125,13 @@ status | phase | failedStage | retryable | capabilities
 
 - [终端运行时](Terminal-Runtime) · [Ubuntu rootfs 供给](Ubuntu-Rootfs)
 - [终端 API 契约](Terminal-API-Reference) · [Termux 能力矩阵](Termux-Capability-Matrix)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

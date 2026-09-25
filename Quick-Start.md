@@ -1,5 +1,28 @@
 # 快速开始
 
+<div align="center">
+
+**🚀 入门** · [🏠 首页](Home) › Quick-Start
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 环境要求](#1-环境要求)
+- [2. 路线 A：直接安装 APK（推荐先走这条）](#2-路线-a直接安装-apk推荐先走这条)
+- [3. 路线 B：从源码构建](#3-路线-b从源码构建)
+- [4. 配置 LLM（BYO-LLM）](#4-配置-llmbyo-llm)
+- [5. 解锁更多能力（全部可选，无 Root 也能玩）](#5-解锁更多能力全部可选无-root-也能玩)
+- [6. 第一句话该说什么](#6-第一句话该说什么)
+- [7. 接下来读什么](#7-接下来读什么)
+
+</details>
+
 > 目标：5 分钟跑起来并让智能体替你干第一件活。三种路线任选其一 —— **装 APK**（最省事）、
 > **自己构建**（要改代码）、**先了解后再装**。
 
@@ -22,7 +45,7 @@
 
 > [!NOTE]
 > 如果系统提示"应用针对旧版 Android 开发"，这是预期的：项目必须 `targetSdk = 28`，
-> 原因见 [终端运行时](Terminal-Runtime#为什么必须-targetsdk-28)。
+> 原因见 [终端运行时](Terminal-Runtime#3-为什么必须-targetsdk--28)。
 
 ## 3. 路线 B：从源码构建
 
@@ -81,7 +104,7 @@ chmod +x gradlew
   推理模型（DeepSeek-R1 / Qwen3-thinking / o 系列）反过来：`NONE` + `MEDIUM/HIGH`；
 - **怀疑它在乱猜**：切 `Assist` 模式，遇到多选会强制弹菜单让你决策。
 
-模式语义见 [Agent 引擎](Agent-Engine#六种工作模式)。
+模式语义见 [Agent 引擎](Agent-Engine#2-六种工作模式agentmode)。
 
 ## 7. 接下来读什么
 
@@ -94,3 +117,13 @@ chmod +x gradlew
 | 让它帮你逛网页 | [浏览器智能体](Browser-Agent) |
 | 让它记住操作并 0 token 复现 | [cs-mem 认知记忆](cs-mem) |
 | 出问题了 | [故障排查](Troubleshooting) · [FAQ](FAQ) |
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

@@ -1,5 +1,27 @@
 # 架构总览
 
+<div align="center">
+
+**🏗️ 架构** · [🏠 首页](Home) › Architecture
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 分层全景](#1-分层全景)
+- [2. 三条设计红线](#2-三条设计红线)
+- [3. 一次对话的完整数据流](#3-一次对话的完整数据流)
+- [4. 两条执行路径的关系](#4-两条执行路径的关系)
+- [5. 进程模型与保活](#5-进程模型与保活)
+- [6. 从"改一行 UI"到"加一个能力"的最短路径](#6-从改一行-ui到加一个能力的最短路径)
+
+</details>
+
 > **一句话**：三层干净隔离 —— `core:*` 是零 Android 依赖的纯 JVM 智能体内核，
 > `platform:*` 是把内核落到 Android 上的平台实现，`:app` 只做 Compose UI 与 Hilt 装配。
 > 内核不知道 Android 存在，平台不知道 UI 存在。
@@ -144,3 +166,13 @@ sequenceDiagram
 | 加一屏 UI | `app/.../ui/screen/<name>/` + 在 `ApexRoot.kt` 抽屉目的地注册 —— 见 [界面导航地图](UI-Guide) |
 | 加一块记忆 | `platform/cs-mem` 的 entity + DAO + 写入 actor —— 见 [cs-mem 认知记忆](cs-mem) |
 | 加一条 CI 门禁 | `.github/workflows/quality-gate.yml` 或 `scripts/` —— 见 [质量门禁](Quality-Gates) |
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

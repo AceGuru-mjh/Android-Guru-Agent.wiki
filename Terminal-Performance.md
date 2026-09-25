@@ -1,5 +1,27 @@
 # 终端性能（ATR 2.0 指标）
 
+<div align="center">
+
+**🖥️ 终端 & Linux** · [🏠 首页](Home) › Terminal-Performance
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 七项指标](#1-七项指标)
+- [2. 五个设计选择](#2-五个设计选择)
+- [3. 内存有界策略](#3-内存有界策略)
+- [4. 已知未优化项（v2+）](#4-已知未优化项v2)
+- [5. 验证方式](#5-验证方式)
+- [6. 相关页面](#6-相关页面)
+
+</details>
+
 > 规格来源 **ATR 2.0 Final Spec §49**；v1 的 7 项指标**全部达成**。
 > 来源 `docs/PERF.md`。
 
@@ -70,3 +92,13 @@ adb shell am instrument -w \
 - [终端运行时](Terminal-Runtime) · [终端 API 契约](Terminal-API-Reference)
 - [混沌工程与崩溃审计](Chaos-Engineering)（OOM 与有界化修复）
 - [深度文档索引](Docs-Index)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

@@ -1,5 +1,29 @@
 # 仓库脚本
 
+<div align="center">
+
+**🛠️ 工程化** · [🏠 首页](Home) › Scripts
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 一览](#1-一览)
+- [2. `check_code_quality.sh`](#2-check_code_qualitysh)
+- [3. `check_file_size.sh`](#3-check_file_sizesh)
+- [4. `kotlin_balance.py`](#4-kotlin_balancepy)
+- [5. `fetch_rootfs.sh`](#5-fetch_rootfssh)
+- [6. `compile_terminal_jvm.sh`](#6-compile_terminal_jvmsh)
+- [7. 本地预提交推荐组合](#7-本地预提交推荐组合)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > `scripts/` 下的 5 个脚本，是质量门禁与 rootfs 暂存的落脚点。全部可在仓库根目录直接执行。
 
 ## 1. 一览
@@ -88,3 +112,13 @@ scripts/check_file_size.sh \
 
 - [质量门禁](Quality-Gates) · [CI 流水线](CI-Pipelines) · [从源码构建](Build-from-Source)
 - [Ubuntu rootfs 供给](Ubuntu-Rootfs)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

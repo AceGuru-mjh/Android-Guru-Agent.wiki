@@ -1,5 +1,29 @@
 # 架构决策记录（ADR 索引）
 
+<div align="center">
+
+**🏗️ 架构** · [🏠 首页](Home) › Architecture-Decisions
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. T76：长任务运行时](#1-t76长任务运行时)
+- [2. T81：终端执行基础设施 2.0](#2-t81终端执行基础设施-20)
+- [3. T82：Ubuntu 产品生命周期](#3-t82ubuntu-产品生命周期)
+- [4. 死层判决（跨 T81/T82 一致）](#4-死层判决跨-t81t82-一致)
+- [5. 有意延迟（NOT silently skipped，7 项）](#5-有意延迟not-silently-skipped7-项)
+- [6. 跨文档的"数字纠偏"](#6-跨文档的数字纠偏)
+- [7. CI 盲区登记（跨文档反复出现）](#7-ci-盲区登记跨文档反复出现)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > 本项目用交付报告 + ADR 记录"为什么这样决定"。本页汇总跨任务的关键决策。
 > 原文：`docs/T76_ADR.md`、`docs/T81_ARCHITECTURE_ASSESSMENT.md`、`docs/T82_FINAL_REPORT.md`、
 > `docs/terminal/TERMUX_CAPABILITY_MATRIX.md` §15。
@@ -86,3 +110,13 @@
 
 - [任务运行时](Task-Runtime) · [终端 API 契约](Terminal-API-Reference) · [SDK 边界](Terminal-Sdk-Boundary)
 - [Ubuntu 生命周期](Ubuntu-Lifecycle) · [深度文档索引](Docs-Index)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

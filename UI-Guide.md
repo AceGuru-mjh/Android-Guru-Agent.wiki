@@ -1,5 +1,26 @@
 # 界面导航地图
 
+<div align="center">
+
+**🚀 入门** · [🏠 首页](Home) › UI-Guide
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 抽屉目的地](#1-抽屉目的地)
+- [2. Agent 主屏元素解剖](#2-agent-主屏元素解剖)
+- [3. 权限屏的三态卡片](#3-权限屏的三态卡片)
+- [4. 加一屏 UI 的标准姿势](#4-加一屏-ui-的标准姿势)
+- [5. 相关页面](#5-相关页面)
+
+</details>
+
 > 单 Activity + **全 Compose**（`app/src/main/res` 只有资源，没有 View 布局）：
 > `MainActivity` → `ModalNavigationDrawer` 抽屉导航。本页是"某个功能在哪一屏"的反查表。
 
@@ -80,3 +101,13 @@ UI 组件库：
 - [Agent 引擎](Agent-Engine) —— 主屏在渲染哪些事件
 - [Terminal 运行时](Terminal-Runtime) —— 终端屏背后的东西
 - [cs-mem 认知记忆](cs-mem) —— 记忆屏在看什么
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

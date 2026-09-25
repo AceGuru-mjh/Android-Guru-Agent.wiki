@@ -1,5 +1,30 @@
 # 浏览器智能体设计裁决
 
+<div align="center">
+
+**🔧 能力** · [🏠 首页](Home) › Browser-Design
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 范式对照（2024 旧范式 → 本项目裁决）](#1-范式对照2024-旧范式--本项目裁决)
+- [2. 四项创新实现](#2-四项创新实现)
+- [3. 状态机与工具接口](#3-状态机与工具接口)
+- [4. 缺口审计落地](#4-缺口审计落地)
+- [5. Chrome 层（给人用的浏览器界面）](#5-chrome-层给人用的浏览器界面)
+- [6. 浮窗安全的三个坑](#6-浮窗安全的三个坑)
+- [7. 验证](#7-验证)
+- [8. 超纲推演（严禁进生产代码）](#8-超纲推演严禁进生产代码)
+- [9. 相关页面](#9-相关页面)
+
+</details>
+
 > 对标并**四点超越** Operit（`com.ai.assistance.operit`）。
 > 来源：`docs/web-browser-automation-final.md`、`docs/web-browser-chrome.md`。
 
@@ -158,3 +183,13 @@ JS 弹窗人机双通道 · 网页权限三档（拒绝 / 仅此一次 / 总是�
 
 - [浏览器智能体](Browser-Agent)（工具视角）· [工具系统](Tool-System)
 - [UI 审计](UI-Audits) · [混沌工程](Chaos-Engineering)（BrowserEngine 线程契约问题）
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

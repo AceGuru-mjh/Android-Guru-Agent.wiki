@@ -1,5 +1,29 @@
 # 测试体系
 
+<div align="center">
+
+**🛠️ 工程化** · [🏠 首页](Home) › Testing
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 测试金字塔](#1-测试金字塔)
+- [2. 确定性原则（三个"无"）](#2-确定性原则三个无)
+- [3. 回归锁定原则](#3-回归锁定原则)
+- [4. 模块矩阵](#4-模块矩阵)
+- [5. 常用命令](#5-常用命令)
+- [6. 替身（Fake）规范](#6-替身fake规范)
+- [7. 不允许的事](#7-不允许的事)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > Wiki 版摘要；**单一权威文档是仓库的 `docs/TESTING.md`**（理念 / 矩阵 / 替身规范 / FAQ /
 > 74 个测试文件清单）。本文给你"该怎么测、怎么跑、什么必须测"的速查版本。
 
@@ -106,3 +130,13 @@ scripts/compile_terminal_jvm.sh
 
 - [CI 流水线](CI-Pipelines) · [质量门禁](Quality-Gates) · [仓库脚本](Scripts)
 - [Contributing](Contributing) —— 提交要求
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

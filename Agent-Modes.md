@@ -1,5 +1,29 @@
 # 六种 Agent 模式详解
 
+<div align="center">
+
+**🧠 Agent 内核** · [🏠 首页](Home) › Agent-Modes
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 模式总览与切换机制](#1-模式总览与切换机制)
+- [2. 系统提示注入（`EnginePrompts.kt`）](#2-系统提示注入enginepromptskt)
+- [3. Spec 模式的内部流程](#3-spec-模式的内部流程)
+- [4. Reflect 模式的三步循环](#4-reflect-模式的三步循环)
+- [5. Assist 模式与 `ask_user_choice`](#5-assist-模式与-ask_user_choice)
+- [6. 预置配置组合（companion）](#6-预置配置组合companion)
+- [7. 与编排器的关系](#7-与编排器的关系)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > 模式栏横向滚动切换，由 `AgentConfig.mode` 驱动引擎行为。本文是 [Agent 引擎](Agent-Engine) 的深入篇：
 > 每种模式的系统提示措辞、内部流程、事件与 UI 表现、以及切换到底改了什么。
 
@@ -109,3 +133,13 @@ UI 侧对应 `SpecMessage` 规格卡片 + 确认对话框。
 ## 8. 相关页面
 
 - [Agent 引擎](Agent-Engine) · [任务运行时与持久化](Task-Runtime) · [上下文压缩](Context-Compression)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

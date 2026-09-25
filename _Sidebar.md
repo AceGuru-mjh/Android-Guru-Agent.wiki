@@ -1,7 +1,14 @@
-# Wiki 导航
+<div align="center">
+
+**📖 Wiki 导航**
+
+[🏠 首页](Home)
+
+</div>
+
+---
 
 ### 🚀 入门
-- [首页](Home)
 - [快速开始](Quick-Start)
 - [界面导航地图](UI-Guide)
 - [设置项参考](Settings-Reference)
@@ -45,7 +52,7 @@
 - [终端迁移](Terminal-Migration)
 - [原生层 C++/JNI](Native-Layer)
 
-### 🧠 记忆
+### 💡 记忆
 - [cs-mem 认知记忆](cs-mem)
 - [记忆生命周期](Memory-Lifecycle)
 - [记忆系统调研](Memory-Research)
@@ -69,7 +76,7 @@
 - [持久化与保活](Persistence-and-Background)
 - [深度文档索引](Docs-Index)
 
-### 🔒 其他
+### 🔒 参考
 - [安全与隐私](Security-and-Privacy)
 - [故障排查](Troubleshooting)
 - [路线图](Roadmap)
@@ -77,4 +84,10 @@
 
 ---
 
-[← 回到首页](Home)
+<div align="center">
+
+<sub>共 57 页 · 4,400+ 行</sub>
+
+[🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues) · [⭐ Star 仓库](https://github.com/AceGuru-mjh/Android-Guru-Agent)
+
+</div>

@@ -1,5 +1,29 @@
 # Ubuntu rootfs 供给
 
+<div align="center">
+
+**🖥️ 终端 & Linux** · [🏠 首页](Home) › Ubuntu-Rootfs
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 为什么改成内置](#1-为什么改成内置)
+- [2. 完整链路](#2-完整链路)
+- [3. 构建期：`scripts/fetch_rootfs.sh`](#3-构建期scriptsfetch_rootfssh)
+- [4. 打包要点](#4-打包要点)
+- [5. 运行时：`BundledRootfsSource`](#5-运行时bundledrootfssource)
+- [6. 生命周期编排](#6-生命周期编排)
+- [7. 常见问题](#7-常见问题)
+- [8. 相关页面](#8-相关页面)
+
+</details>
+
 > 从"应用内下载安装"转向"**构建期内置、开箱即用**"（T83）。本页讲清楚这条可审计链的
 > 构建期一半（脚本）与运行时一半（代码），以及三处指纹一致性为什么是硬约束。
 
@@ -94,3 +118,13 @@ flowchart LR
 - [从源码构建](Build-from-Source) / [CI 流水线](CI-Pipelines) —— 谁在调用这个脚本
 - [仓库脚本](Scripts) —— 脚本参数全览
 - [安全与隐私](Security-and-Privacy) —— 为什么指纹可审计很重要
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>

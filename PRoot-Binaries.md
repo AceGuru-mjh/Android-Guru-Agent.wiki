@@ -1,5 +1,28 @@
 # PRoot 预编译二进制溯源（P71）
 
+<div align="center">
+
+**🖥️ 终端 & Linux** · [🏠 首页](Home) › PRoot-Binaries
+
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+
+</div>
+
+---
+
+<details>
+<summary><b>📑 本页目录</b></summary>
+
+- [1. 为什么用预置二进制](#1-为什么用预置二进制)
+- [2. 文件 / 来源 / 版本](#2-文件--来源--版本)
+- [3. 完整性校验](#3-完整性校验)
+- [4. 运行时库解析（为什么需要符号链接）](#4-运行时库解析为什么需要符号链接)
+- [5. 许可](#5-许可)
+- [6. 升级策略](#6-升级策略)
+- [7. 相关页面](#7-相关页面)
+
+</details>
+
 > `platform/terminal/src/main/jniLibs/` 里的每个二进制都登记了来源、版本、许可与 SHA-256。
 > 来源 `docs/proot-binary-provenance.md`。
 
@@ -75,3 +98,13 @@ v1 仍发 Termux 构建，因为它在目标 ABI 矩阵上久经考验。
 
 - [终端运行时](Terminal-Runtime) · [SDK 边界](Terminal-Sdk-Boundary)
 - [质量门禁](Quality-Gates)（CI 指纹复核）· [安全与隐私](Security-and-Privacy)
+
+---
+
+<div align="center">
+
+[🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
+
+<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+
+</div>
