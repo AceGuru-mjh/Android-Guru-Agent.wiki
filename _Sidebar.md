@@ -2,7 +2,9 @@
 
 **📖 Wiki 导航**
 
-[🏠 首页](Home)
+<a href="Home">🏠 首页</a> · <a href="Quick-Start">🚀 快速开始</a> · <a href="Docs-Index">📚 文档索引</a> · <a href="Glossary">🧭 术语速查</a>
+
+<img src="https://img.shields.io/badge/📖_Wiki-58_页-1F6FEB?logo=github" alt="58 pages"/> <img src="https://img.shields.io/badge/版本-v1.4.4-0077B5" alt="version"/> <a href="https://github.com/AceGuru-mjh/Android-Guru-Agent"><img src="https://img.shields.io/github/stars/AceGuru-mjh/Android-Guru-Agent?style=flat-square&color=yellow" alt="stars"/></a>
 
 </div>
 
@@ -38,6 +40,10 @@
 - [浏览器智能体](Browser-Agent)
 - [浏览器设计裁决](Browser-Design)
 - [技能与斜杠命令](Skills-and-Slash-Commands)
+
+### 🛰️ MCP 生态
+- [MCP 生态总览](MCP-Ecosystem) `新`
+- （沙箱 MCP · 官方 Hub · 逆向 Host · 门控语义）
 
 ### 🖥️ 终端 & Linux
 - [终端运行时](Terminal-Runtime)
@@ -86,7 +92,7 @@
 
 <div align="center">
 
-<sub>共 57 页 · 4,400+ 行</sub>
+<sub>共 58 页 · 4,600+ 行 · 随主干 `main` 演进</sub>
 
 [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues) · [⭐ Star 仓库](https://github.com/AceGuru-mjh/Android-Guru-Agent)
 

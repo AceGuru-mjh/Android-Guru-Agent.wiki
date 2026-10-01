@@ -40,23 +40,25 @@ PRoot 沙箱化 Ubuntu 24.04 终端 · 仿生认知记忆 cs-mem · 三级权限
 
 **项目事实**
 
-<img src="https://img.shields.io/badge/📦_gradle_modules-13-8A2BE2" alt="13 Modules"/>
+<img src="https://img.shields.io/badge/📦_gradle_modules-20-8A2BE2" alt="13 Modules"/>
 <img src="https://img.shields.io/badge/🧰_tools-109-ff69b4" alt="109 Tools"/>
 <img src="https://img.shields.io/badge/🧠_agent_modes-6-00C2D1" alt="6 Modes"/>
 <img src="https://img.shields.io/badge/sandbox-PRoot_Ubuntu_24.04-E95420?logo=ubuntu&logoColor=white" alt="Ubuntu"/>
 <img src="https://img.shields.io/badge/ABI-arm64·x86__64·v7a-3DDC84" alt="ABI"/>
 <img src="https://img.shields.io/badge/API-OpenAI_compatible-412991?logo=openai&logoColor=white" alt="OpenAI"/>
 <img src="https://img.shields.io/badge/🛰️_LLM-none_required_locally-559E39" alt="BYO LLM"/>
-<img src="https://img.shields.io/badge/version-1.2.0_(code_4)-1F6FEB" alt="Version"/>
+<img src="https://img.shields.io/badge/version-1.4.4_(code_19)-1F6FEB" alt="Version"/>
 <img src="https://img.shields.io/badge/status-active·alpha-2ea44f?logo=git&logoColor=white" alt="Status"/>
 <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License TBD"/>
 
 **快速跳转**
 
+<a href="https://aceguru-mjh.github.io/Android-Guru-Agent/"><img src="https://img.shields.io/badge/🌐_官网-aceguru--mjh.github.io-1F6FEB?logo=githubpages&logoColor=white" alt="官网"/></a>
 <a href="#-阅读路线"><img src="https://img.shields.io/badge/🧭_阅读路线-按角色-6E7681" alt="阅读路线"/></a>
 <a href="#-关键事实"><img src="https://img.shields.io/badge/📊_关键事实-数字速查-0077B5" alt="关键事实"/></a>
 <a href="#-项目三条纪律"><img src="https://img.shields.io/badge/⚖️_项目纪律-先读-8B5CF6" alt="纪律"/></a>
 <a href="#-三分钟体验路线"><img src="https://img.shields.io/badge/🚀_三分钟体验-5_分钟-1F6FEB" alt="体验"/></a>
+<a href="https://github.com/AceGuru-mjh/Android-Guru-Agent-Release/releases/latest"><img src="https://img.shields.io/badge/📦_下载_APK-v1.4.4.x-2ea44f?logo=github&logoColor=white" alt="下载 APK"/></a>
 
 </div>
 
@@ -82,7 +84,7 @@ PRoot 沙箱化 Ubuntu 24.04 终端 · 仿生认知记忆 cs-mem · 三级权限
 
 ---
 
-## ✨ 九个差异化亮点
+## ✨ 十个差异化亮点
 
 <table>
 <tr>
@@ -94,14 +96,15 @@ PRoot 沙箱化 Ubuntu 24.04 终端 · 仿生认知记忆 cs-mem · 三级权限
 | 🛡️ | **记忆免疫系统** | 悬浮窗钓鱼 / 无障碍劫持 / 记忆中毒防御：敏感词分级 + 结构完整性 + 可疑指纹隔离 |
 | 🌙 | **梦境渲染** | 息屏 + 充电 + WiFi 时后台巩固：保鲜验证、能量衰减、跨版本拓扑迁移 |
 | 💎 | **晶化** | 能量 ≥8 且成功率 ≥90% 的高频宏固化为 ROM 级技能，免疫衰减与剪枝 |
+| 🛰️ | **MCP 双向生态** | 客户端：npm 生态沙箱接入 + 官方 Hub 仓库直装；服务器：**逆向 Host 让 PC 的 AI 调用手机工具** |
 
 </td>
 <td valign="top" width="50%">
 
 | | 亮点 | 一句话 |
 |:--:|------|--------|
-| 🖥️ | **真 Linux 终端** | 官方 Ubuntu 24.04 rootfs + PRoot 用户态沙箱 + 原生 C++ PTY + 自研 VT100 模拟器 |
-| 🔀 | **双引擎工作流** | 直连 ReAct 引擎 + 任务编排器（状态机 / 恢复规划 / 用户交互门 / 批量执行） |
+| 🖥️ | **真 Linux 终端** | 官方 Ubuntu 24.04 rootfs + PRoot 用户态沙箱 + 原生 C++ PTY + 自研 VT100 模拟器（纯 Kotlin 零依赖） |
+| 🔀 | **双引擎双工位** | Agent 引擎 + 编码引擎（CodeAgentEngine）双工位拆分：长任务韧性 / 子代理 / 胶囊流式 |
 | 🗜️ | **上下文工程** | P7 三级压缩：工具输出截断 → 滑动窗口 → LLM 摘要，双引擎统一水位检查 |
 | 🛰️ | **BYO-LLM** | OpenAI 兼容协议 + 多模型角色路由 + 原生 `reasoning_content` 思维链透传 |
 | ⚡ | **三级权限链** | Root → Shizuku → 沙箱 shell 自动降级，无 Root 也能执行特权命令 |
@@ -126,7 +129,7 @@ PRoot 沙箱化 Ubuntu 24.04 终端 · 仿生认知记忆 cs-mem · 三级权限
 **🚀 入门**
 - [快速开始](Quick-Start) —— 5 分钟跑起来
 - [架构总览](Architecture) —— 三层隔离
-- [模块地图](Module-Map) —— 13 个模块
+- [模块地图](Module-Map) —— 20 个模块
 - [界面导航地图](UI-Guide) —— 功能在哪一屏
 - [设置项参考](Settings-Reference) · [FAQ](FAQ) · [术语速查](Glossary)
 
@@ -135,6 +138,9 @@ PRoot 沙箱化 Ubuntu 24.04 终端 · 仿生认知记忆 cs-mem · 三级权限
 - [任务编排器](Task-Orchestrator) · [任务运行时与持久化](Task-Runtime)
 - [工具系统](Tool-System) · [工具总目录](Tool-Catalog) · [工具幂等与恢复](Tool-Idempotency-and-Recovery)
 - [LLM 适配层](LLM-Adapter) · [上下文压缩](Context-Compression)
+
+**🛰️ MCP 生态**
+- [MCP 生态总览](MCP-Ecosystem) —— 沙箱接入 / 官方 Hub / 逆向 Host / 门控语义
 
 </td>
 <td valign="top" width="50%">
@@ -176,8 +182,8 @@ PRoot 沙箱化 Ubuntu 24.04 终端 · 仿生认知记忆 cs-mem · 三级权限
 
 | 指标 | 数值 | 指标 | 数值 |
 |------|-----:|------|-----:|
-| Gradle 模块 | 13 | Kotlin 主源码 | 367 文件 / 64,842 行 |
-| Kotlin 测试源码 | 74 文件 / 19,769 行 | C++（PTY / JNI 桥） | 6 文件 / 1,121 行 |
+| Gradle 模块 | 20 | Kotlin 主源码 | 802 文件 / 183,615 行 |
+| Kotlin 测试源码 | 252 文件 / 64,116 行（≈4,008 个 `@Test` 用例） | C++（PTY / JNI / VT 原生层） | 37 文件 / 10,650 行 |
 | 内置工具 | 109（审计实测注册 ≈80，见[口径说明](Tool-Catalog#6-关于到底多少个的口径说明)） | Agent 模式 | 6 |
 | 支持 ABI | arm64-v8a · armeabi-v7a · x86_64 | minSdk / targetSdk / compileSdk | 26 / **28** / 35 |
 | Kotlin · AGP · Gradle | 2.0.21 · 8.7.3 · 8.10 | Compose BOM · Hilt · Room · OkHttp | 2024.12.01 · 2.53.1 · 2.6.1 · 4.12.0 |
@@ -264,7 +270,7 @@ PRoot 沙箱化 Ubuntu 24.04 终端 · 仿生认知记忆 cs-mem · 三级权限
 
 Made with ❤️ and a lot of ☕ · Kotlin · Compose · PRoot · Room
 
-**Android Guru Agent** · [仓库](https://github.com/AceGuru-mjh/Android-Guru-Agent) · [报告问题](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues) · [发起 PR](https://github.com/AceGuru-mjh/Android-Guru-Agent/pulls) · [回到顶部](#wiki-top)
+**Android Guru Agent** · [官网](https://aceguru-mjh.github.io/Android-Guru-Agent/) · [仓库](https://github.com/AceGuru-mjh/Android-Guru-Agent) · [下载 APK](https://github.com/AceGuru-mjh/Android-Guru-Agent-Release/releases/latest) · [报告问题](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues) · [发起 PR](https://github.com/AceGuru-mjh/Android-Guru-Agent/pulls) · [回到顶部](#wiki-top)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%" alt="footer"/>
 

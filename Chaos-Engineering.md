@@ -4,7 +4,7 @@
 
 **🛠️ 工程化** · [🏠 首页](Home) › Chaos-Engineering
 
-<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.2.0_(code_4)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-13-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
+<a href="Home"><img src="https://img.shields.io/badge/🏠_Wiki-首页-1F6FEB?logo=github" alt="Home"/></a> <img src="https://img.shields.io/badge/版本-1.4.4_(code_19)-1F6FEB?logo=github" alt="Version"/> <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"/> <img src="https://img.shields.io/badge/模块-20-8A2BE2?logo=gradle&logoColor=white" alt="Modules"/> <img src="https://img.shields.io/badge/工具-109-ff69b4" alt="Tools"/> <img src="https://img.shields.io/badge/🪶_license-TBD-lightgrey" alt="License"/>
 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=2ea44f&height=90&section=header&text=Chaos%20Engineering&fontSize=26&fontAlignY=42" width="100%" alt="Chaos-Engineering"/>
@@ -39,7 +39,7 @@
 
 | 维度 | 内容 |
 |------|------|
-| 范围 | 全仓库 **13 个 Gradle 模块**（含 ComposeFoundry） |
+| 范围 | 全仓库 **20 个 Gradle 模块**（含 ComposeFoundry） |
 | 方法 | 全量 grep + 逐行人工核对（行号基于 `main@c3176ed`） |
 | 三维 | ① 生命周期竞态 ② 数据一致性与边界值陷阱 ③ 隐式依赖与版本兼容性 |
 | 规模 | 评审 12 项（P0×4 / P1×4 / P2×4）；审计落地 24 处修复，全部经 CI 同款 kotlinc 2.0.21 验证 |
@@ -163,6 +163,6 @@ adb shell dumpsys package com.apex.agent | grep VIBRATE   # 期望 granted=true
 
 [🏠 返回首页](Home) · [📚 文档索引](Docs-Index) · [❓ FAQ](FAQ) · [🔧 故障排查](Troubleshooting) · [🗺️ 路线图](Roadmap) · [🐛 提 Issue](https://github.com/AceGuru-mjh/Android-Guru-Agent/issues)
 
-<sub>Android Guru Agent · v1.2.0 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
+<sub>Android Guru Agent · v1.4.4 · Kotlin 2.0.21 · Compose · PRoot · Room</sub>
 
 </div>
